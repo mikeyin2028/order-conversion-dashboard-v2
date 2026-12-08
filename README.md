@@ -28,4 +28,4 @@ Pages 从 `main` 分支的 `/docs` 发布。扫描后，本机保存完整解析
 
 - 不要上传根目录 `data/dashboard.json`。
 - 不要把网易邮箱授权码或 GitHub Token 写入源码、JSON、截图或聊天。
-- GitHub Token 由 Windows 用户环境变量 `GITHUB_TOKEN` 提供，限定到本仓库的 Contents 写入权限。
+- GitHub Token 由 Windows 用户环境变量 `GITHUB_TOKEN` 提供；Fine-grained Token 必须允许访问 `order-conversion-dashboard-v2`，并授予 `Contents: Read and write`。修改环境变量后需重启 `server.py`。

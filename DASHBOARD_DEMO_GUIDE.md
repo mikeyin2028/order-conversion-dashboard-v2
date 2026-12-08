@@ -89,7 +89,7 @@ GitHub Pages 发布的是静态页面，不执行 Python。邮箱扫描和 GitHu
 - Resource owner：`mikeyin2028`
 - Repository access：只选 `order-conversion-dashboard-v2`
 - Repository permissions：`Contents` 设为 **Read and write**；`Metadata` 只读为 GitHub 自动要求
-- Token 不发到聊天、不写入项目文件。Windows 用户环境变量名为 `GITHUB_TOKEN`。
+- Token 不发到聊天、不写入项目文件。Windows 用户环境变量名为 `GITHUB_TOKEN`。若扫描后返回 HTTP 403，通常是 Token 未授权访问新仓库或缺少 `Contents: Read and write`；更新权限/环境变量后，重启 `server.py` 再重试发布。
 
 Token 过期或撤销后，需要在本机更新环境变量并重启 `server.py`。
 
