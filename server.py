@@ -19,7 +19,7 @@ from urllib.parse import parse_qs
 
 ROOT = Path(__file__).resolve().parent
 HOST = "127.0.0.1"
-PORT = int(os.environ.get("DASHBOARD_PORT", "8765"))
+PORT = int(os.environ.get("DASHBOARD_PORT", "8766"))
 IMAP_HOST = os.environ.get("MAIL_IMAP_HOST", "imaphz.qiye.163.com")
 IMAP_PORT = int(os.environ.get("MAIL_IMAP_PORT", "993"))
 DATA_FILE = ROOT / "data" / "dashboard.json"
