@@ -10,6 +10,7 @@
 - `docs/index.html`：GitHub Pages 看板。
 - `docs/data/dashboard.json`：公开页面读取的按日期、Package 和状态汇总的数据。
 - [DASHBOARD_DEMO_GUIDE.md](DASHBOARD_DEMO_GUIDE.md)：项目流程、GitHub 首次使用步骤和通用看板经验。
+- [TECH_STACK_SUMMARY.md](TECH_STACK_SUMMARY.md)：项目技术、平台与国内外方案对比模板。
 
 ## 本机启动
 
