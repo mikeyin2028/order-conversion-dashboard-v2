@@ -1,4 +1,2246 @@
 {
-  "updatedAt": null,
-  "records": []
+  "updatedAt": "2026-12-08T03:27:17.427430+00:00",
+  "displayDays": 30,
+  "records": [
+    {
+      "date": "2026-11-08",
+      "package": "EDIAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 127,
+      "errorCount": 0,
+      "amount": 3493.3599999999997,
+      "runErrors": 0,
+      "mailCount": 5
+    },
+    {
+      "date": "2026-11-08",
+      "package": "DropShipAmazonAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 109,
+      "errorCount": 0,
+      "amount": 1615.517,
+      "runErrors": 0,
+      "mailCount": 5
+    },
+    {
+      "date": "2026-11-08",
+      "package": "DropShipChannelAdvisorAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 59,
+      "errorCount": 0,
+      "amount": 615.0096,
+      "runErrors": 0,
+      "mailCount": 5
+    },
+    {
+      "date": "2026-11-08",
+      "package": "WAYFAIRAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 120,
+      "errorCount": 0,
+      "amount": 6648.66,
+      "runErrors": 0,
+      "mailCount": 2
+    },
+    {
+      "date": "2026-11-08",
+      "package": "AEMirrorAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 8,
+      "errorCount": 0,
+      "amount": 16612.545,
+      "runErrors": 0,
+      "mailCount": 4
+    },
+    {
+      "date": "2026-11-08",
+      "package": "DropShipFTPAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 3,
+      "errorCount": 0,
+      "amount": 54.33,
+      "runErrors": 0,
+      "mailCount": 2
+    },
+    {
+      "date": "2026-11-08",
+      "package": "EDI856",
+      "kind": "SUCCESS",
+      "successCount": 83,
+      "errorCount": 6,
+      "amount": 0,
+      "runErrors": 0,
+      "mailCount": 3
+    },
+    {
+      "date": "2026-11-08",
+      "package": "EDI810",
+      "kind": "SUCCESS",
+      "successCount": 0,
+      "errorCount": 199,
+      "amount": 0,
+      "runErrors": 0,
+      "mailCount": 1
+    },
+    {
+      "date": "2026-11-09",
+      "package": "EDI810",
+      "kind": "SUCCESS",
+      "successCount": 292,
+      "errorCount": 796,
+      "amount": 0,
+      "runErrors": 0,
+      "mailCount": 4
+    },
+    {
+      "date": "2026-11-09",
+      "package": "EDI856",
+      "kind": "SUCCESS",
+      "successCount": 560,
+      "errorCount": 14,
+      "amount": 0,
+      "runErrors": 0,
+      "mailCount": 7
+    },
+    {
+      "date": "2026-11-09",
+      "package": "AEMirrorAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 243,
+      "errorCount": 0,
+      "amount": 267292.875,
+      "runErrors": 0,
+      "mailCount": 15
+    },
+    {
+      "date": "2026-11-09",
+      "package": "EDIAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 422,
+      "errorCount": 0,
+      "amount": 11642.53,
+      "runErrors": 0,
+      "mailCount": 16
+    },
+    {
+      "date": "2026-11-09",
+      "package": "DropShipAmazonAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 348,
+      "errorCount": 0,
+      "amount": 4358.388,
+      "runErrors": 0,
+      "mailCount": 14
+    },
+    {
+      "date": "2026-11-09",
+      "package": "DropShipChannelAdvisorAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 141,
+      "errorCount": 0,
+      "amount": 1531.0202999999997,
+      "runErrors": 0,
+      "mailCount": 13
+    },
+    {
+      "date": "2026-11-09",
+      "package": "WAYFAIRAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 262,
+      "errorCount": 0,
+      "amount": 17833.04,
+      "runErrors": 0,
+      "mailCount": 5
+    },
+    {
+      "date": "2026-11-10",
+      "package": "EDI810",
+      "kind": "SUCCESS",
+      "successCount": 268,
+      "errorCount": 800,
+      "amount": 0,
+      "runErrors": 0,
+      "mailCount": 4
+    },
+    {
+      "date": "2026-11-10",
+      "package": "EDI856",
+      "kind": "SUCCESS",
+      "successCount": 539,
+      "errorCount": 14,
+      "amount": 0,
+      "runErrors": 0,
+      "mailCount": 7
+    },
+    {
+      "date": "2026-11-10",
+      "package": "AEMirrorAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 252,
+      "errorCount": 0,
+      "amount": 246192.55450000003,
+      "runErrors": 0,
+      "mailCount": 16
+    },
+    {
+      "date": "2026-11-10",
+      "package": "EDIAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 445,
+      "errorCount": 0,
+      "amount": 13654.470000000001,
+      "runErrors": 0,
+      "mailCount": 16
+    },
+    {
+      "date": "2026-11-10",
+      "package": "DropShipAmazonAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 275,
+      "errorCount": 0,
+      "amount": 3707.8050000000003,
+      "runErrors": 0,
+      "mailCount": 15
+    },
+    {
+      "date": "2026-11-10",
+      "package": "DropShipChannelAdvisorAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 131,
+      "errorCount": 0,
+      "amount": 1460.0292000000002,
+      "runErrors": 0,
+      "mailCount": 12
+    },
+    {
+      "date": "2026-11-10",
+      "package": "WAYFAIRAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 226,
+      "errorCount": 0,
+      "amount": 15503.039999999999,
+      "runErrors": 0,
+      "mailCount": 5
+    },
+    {
+      "date": "2026-11-11",
+      "package": "EDI810",
+      "kind": "SUCCESS",
+      "successCount": 372,
+      "errorCount": 800,
+      "amount": 0,
+      "runErrors": 0,
+      "mailCount": 4
+    },
+    {
+      "date": "2026-11-11",
+      "package": "EDI856",
+      "kind": "SUCCESS",
+      "successCount": 537,
+      "errorCount": 18,
+      "amount": 0,
+      "runErrors": 0,
+      "mailCount": 9
+    },
+    {
+      "date": "2026-11-11",
+      "package": "AEMirrorAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 221,
+      "errorCount": 0,
+      "amount": 192515.561,
+      "runErrors": 0,
+      "mailCount": 14
+    },
+    {
+      "date": "2026-11-11",
+      "package": "EDIAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 474,
+      "errorCount": 0,
+      "amount": 13343.269999999999,
+      "runErrors": 0,
+      "mailCount": 15
+    },
+    {
+      "date": "2026-11-11",
+      "package": "DropShipAmazonAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 312,
+      "errorCount": 0,
+      "amount": 4044.8869999999997,
+      "runErrors": 0,
+      "mailCount": 15
+    },
+    {
+      "date": "2026-11-11",
+      "package": "DropShipChannelAdvisorAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 112,
+      "errorCount": 0,
+      "amount": 1274.6821000000002,
+      "runErrors": 0,
+      "mailCount": 12
+    },
+    {
+      "date": "2026-11-11",
+      "package": "WAYFAIRAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 244,
+      "errorCount": 0,
+      "amount": 17278.54,
+      "runErrors": 0,
+      "mailCount": 5
+    },
+    {
+      "date": "2026-11-12",
+      "package": "EDI810",
+      "kind": "SUCCESS",
+      "successCount": 304,
+      "errorCount": 800,
+      "amount": 0,
+      "runErrors": 0,
+      "mailCount": 4
+    },
+    {
+      "date": "2026-11-12",
+      "package": "EDI856",
+      "kind": "SUCCESS",
+      "successCount": 641,
+      "errorCount": 21,
+      "amount": 0,
+      "runErrors": 0,
+      "mailCount": 9
+    },
+    {
+      "date": "2026-11-12",
+      "package": "AEMirrorAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 197,
+      "errorCount": 0,
+      "amount": 193186.37000000002,
+      "runErrors": 0,
+      "mailCount": 15
+    },
+    {
+      "date": "2026-11-12",
+      "package": "EDIAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 444,
+      "errorCount": 0,
+      "amount": 11847.849999999999,
+      "runErrors": 0,
+      "mailCount": 16
+    },
+    {
+      "date": "2026-11-12",
+      "package": "DropShipAmazonAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 322,
+      "errorCount": 0,
+      "amount": 4340.638,
+      "runErrors": 0,
+      "mailCount": 15
+    },
+    {
+      "date": "2026-11-12",
+      "package": "DropShipChannelAdvisorAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 154,
+      "errorCount": 0,
+      "amount": 1896.0170000000003,
+      "runErrors": 0,
+      "mailCount": 15
+    },
+    {
+      "date": "2026-11-12",
+      "package": "WAYFAIRAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 249,
+      "errorCount": 0,
+      "amount": 19034.08,
+      "runErrors": 0,
+      "mailCount": 5
+    },
+    {
+      "date": "2026-11-13",
+      "package": "EDI810",
+      "kind": "SUCCESS",
+      "successCount": 472,
+      "errorCount": 800,
+      "amount": 0,
+      "runErrors": 0,
+      "mailCount": 4
+    },
+    {
+      "date": "2026-11-13",
+      "package": "EDI856",
+      "kind": "SUCCESS",
+      "successCount": 476,
+      "errorCount": 33,
+      "amount": 0,
+      "runErrors": 0,
+      "mailCount": 7
+    },
+    {
+      "date": "2026-11-13",
+      "package": "AEMirrorAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 253,
+      "errorCount": 0,
+      "amount": 381396.36100000003,
+      "runErrors": 0,
+      "mailCount": 16
+    },
+    {
+      "date": "2026-11-13",
+      "package": "EDIAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 285,
+      "errorCount": 0,
+      "amount": 9679.96,
+      "runErrors": 0,
+      "mailCount": 16
+    },
+    {
+      "date": "2026-11-13",
+      "package": "DropShipAmazonAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 415,
+      "errorCount": 0,
+      "amount": 5569.320000000001,
+      "runErrors": 0,
+      "mailCount": 15
+    },
+    {
+      "date": "2026-11-13",
+      "package": "DropShipChannelAdvisorAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 138,
+      "errorCount": 0,
+      "amount": 1705.7842999999998,
+      "runErrors": 0,
+      "mailCount": 14
+    },
+    {
+      "date": "2026-11-13",
+      "package": "WAYFAIRAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 249,
+      "errorCount": 0,
+      "amount": 16472.59,
+      "runErrors": 0,
+      "mailCount": 5
+    },
+    {
+      "date": "2026-11-13",
+      "package": "DropShipFTPAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 1,
+      "errorCount": 0,
+      "amount": 16.61,
+      "runErrors": 0,
+      "mailCount": 1
+    },
+    {
+      "date": "2026-11-14",
+      "package": "EDI810",
+      "kind": "SUCCESS",
+      "successCount": 51,
+      "errorCount": 800,
+      "amount": 0,
+      "runErrors": 0,
+      "mailCount": 4
+    },
+    {
+      "date": "2026-11-14",
+      "package": "EDI856",
+      "kind": "SUCCESS",
+      "successCount": 23,
+      "errorCount": 42,
+      "amount": 0,
+      "runErrors": 0,
+      "mailCount": 7
+    },
+    {
+      "date": "2026-11-14",
+      "package": "AEMirrorAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 58,
+      "errorCount": 0,
+      "amount": 37880.65,
+      "runErrors": 0,
+      "mailCount": 12
+    },
+    {
+      "date": "2026-11-14",
+      "package": "EDIAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 526,
+      "errorCount": 0,
+      "amount": 17401.57,
+      "runErrors": 0,
+      "mailCount": 15
+    },
+    {
+      "date": "2026-11-14",
+      "package": "DropShipAmazonAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 427,
+      "errorCount": 0,
+      "amount": 5621.837999999999,
+      "runErrors": 0,
+      "mailCount": 15
+    },
+    {
+      "date": "2026-11-14",
+      "package": "DropShipChannelAdvisorAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 168,
+      "errorCount": 0,
+      "amount": 2084.589,
+      "runErrors": 0,
+      "mailCount": 15
+    },
+    {
+      "date": "2026-11-14",
+      "package": "WAYFAIRAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 288,
+      "errorCount": 0,
+      "amount": 22217.25,
+      "runErrors": 0,
+      "mailCount": 5
+    },
+    {
+      "date": "2026-11-14",
+      "package": "DropShipFTPAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 4,
+      "errorCount": 0,
+      "amount": 102.62,
+      "runErrors": 0,
+      "mailCount": 3
+    },
+    {
+      "date": "2026-11-15",
+      "package": "EDI810",
+      "kind": "SUCCESS",
+      "successCount": 30,
+      "errorCount": 800,
+      "amount": 0,
+      "runErrors": 0,
+      "mailCount": 4
+    },
+    {
+      "date": "2026-11-15",
+      "package": "EDI856",
+      "kind": "SUCCESS",
+      "successCount": 71,
+      "errorCount": 54,
+      "amount": 0,
+      "runErrors": 0,
+      "mailCount": 9
+    },
+    {
+      "date": "2026-11-15",
+      "package": "EDIAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 728,
+      "errorCount": 0,
+      "amount": 20973.850000000002,
+      "runErrors": 0,
+      "mailCount": 16
+    },
+    {
+      "date": "2026-11-15",
+      "package": "DropShipAmazonAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 509,
+      "errorCount": 0,
+      "amount": 5997.918,
+      "runErrors": 0,
+      "mailCount": 15
+    },
+    {
+      "date": "2026-11-15",
+      "package": "DropShipChannelAdvisorAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 249,
+      "errorCount": 0,
+      "amount": 2565.2068,
+      "runErrors": 0,
+      "mailCount": 15
+    },
+    {
+      "date": "2026-11-15",
+      "package": "AEMirrorAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 25,
+      "errorCount": 0,
+      "amount": 11119.177499999998,
+      "runErrors": 0,
+      "mailCount": 8
+    },
+    {
+      "date": "2026-11-15",
+      "package": "WAYFAIRAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 320,
+      "errorCount": 0,
+      "amount": 20190.19,
+      "runErrors": 0,
+      "mailCount": 5
+    },
+    {
+      "date": "2026-11-15",
+      "package": "DropShipFTPAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 3,
+      "errorCount": 0,
+      "amount": 66.44,
+      "runErrors": 0,
+      "mailCount": 2
+    },
+    {
+      "date": "2026-11-16",
+      "package": "EDI810",
+      "kind": "SUCCESS",
+      "successCount": 482,
+      "errorCount": 801,
+      "amount": 0,
+      "runErrors": 0,
+      "mailCount": 4
+    },
+    {
+      "date": "2026-11-16",
+      "package": "EDI856",
+      "kind": "SUCCESS",
+      "successCount": 815,
+      "errorCount": 62,
+      "amount": 0,
+      "runErrors": 0,
+      "mailCount": 8
+    },
+    {
+      "date": "2026-11-16",
+      "package": "AEMirrorAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 258,
+      "errorCount": 0,
+      "amount": 190149.62,
+      "runErrors": 0,
+      "mailCount": 16
+    },
+    {
+      "date": "2026-11-16",
+      "package": "EDIAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 543,
+      "errorCount": 0,
+      "amount": 15794.31,
+      "runErrors": 0,
+      "mailCount": 16
+    },
+    {
+      "date": "2026-11-16",
+      "package": "DropShipAmazonAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 412,
+      "errorCount": 0,
+      "amount": 4799.6669999999995,
+      "runErrors": 0,
+      "mailCount": 15
+    },
+    {
+      "date": "2026-11-16",
+      "package": "DropShipChannelAdvisorAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 176,
+      "errorCount": 0,
+      "amount": 1924.5625999999997,
+      "runErrors": 0,
+      "mailCount": 13
+    },
+    {
+      "date": "2026-11-16",
+      "package": "WAYFAIRAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 271,
+      "errorCount": 0,
+      "amount": 18229.24,
+      "runErrors": 0,
+      "mailCount": 5
+    },
+    {
+      "date": "2026-11-17",
+      "package": "EDI810",
+      "kind": "SUCCESS",
+      "successCount": 825,
+      "errorCount": 809,
+      "amount": 0,
+      "runErrors": 0,
+      "mailCount": 4
+    },
+    {
+      "date": "2026-11-17",
+      "package": "EDI856",
+      "kind": "SUCCESS",
+      "successCount": 966,
+      "errorCount": 101,
+      "amount": 0,
+      "runErrors": 0,
+      "mailCount": 8
+    },
+    {
+      "date": "2026-11-17",
+      "package": "AEMirrorAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 141,
+      "errorCount": 0,
+      "amount": 146176.20799999998,
+      "runErrors": 0,
+      "mailCount": 9
+    },
+    {
+      "date": "2026-11-17",
+      "package": "EDIAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 289,
+      "errorCount": 0,
+      "amount": 9731.98,
+      "runErrors": 0,
+      "mailCount": 15
+    },
+    {
+      "date": "2026-11-17",
+      "package": "DropShipAmazonAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 399,
+      "errorCount": 0,
+      "amount": 5679.639999999999,
+      "runErrors": 0,
+      "mailCount": 15
+    },
+    {
+      "date": "2026-11-17",
+      "package": "DropShipChannelAdvisorAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 133,
+      "errorCount": 0,
+      "amount": 1398.936,
+      "runErrors": 0,
+      "mailCount": 11
+    },
+    {
+      "date": "2026-11-17",
+      "package": "WAYFAIRAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 287,
+      "errorCount": 0,
+      "amount": 20592.06,
+      "runErrors": 0,
+      "mailCount": 5
+    },
+    {
+      "date": "2026-11-17",
+      "package": "DropShipFTPAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 7,
+      "errorCount": 0,
+      "amount": 385.26,
+      "runErrors": 0,
+      "mailCount": 2
+    },
+    {
+      "date": "2026-11-17",
+      "package": "AEMirrorAutoConvert",
+      "kind": "ERROR",
+      "successCount": 0,
+      "errorCount": 0,
+      "amount": 0,
+      "runErrors": 14,
+      "mailCount": 14
+    },
+    {
+      "date": "2026-11-18",
+      "package": "EDI810",
+      "kind": "SUCCESS",
+      "successCount": 444,
+      "errorCount": 820,
+      "amount": 0,
+      "runErrors": 0,
+      "mailCount": 4
+    },
+    {
+      "date": "2026-11-18",
+      "package": "EDI856",
+      "kind": "SUCCESS",
+      "successCount": 643,
+      "errorCount": 165,
+      "amount": 0,
+      "runErrors": 0,
+      "mailCount": 11
+    },
+    {
+      "date": "2026-11-18",
+      "package": "AEMirrorAutoConvert",
+      "kind": "ERROR",
+      "successCount": 0,
+      "errorCount": 0,
+      "amount": 0,
+      "runErrors": 10,
+      "mailCount": 10
+    },
+    {
+      "date": "2026-11-18",
+      "package": "EDIAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 319,
+      "errorCount": 0,
+      "amount": 10928.949999999999,
+      "runErrors": 0,
+      "mailCount": 16
+    },
+    {
+      "date": "2026-11-18",
+      "package": "DropShipAmazonAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 332,
+      "errorCount": 0,
+      "amount": 5113.175000000001,
+      "runErrors": 0,
+      "mailCount": 16
+    },
+    {
+      "date": "2026-11-18",
+      "package": "DropShipChannelAdvisorAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 148,
+      "errorCount": 0,
+      "amount": 1922.8629,
+      "runErrors": 0,
+      "mailCount": 15
+    },
+    {
+      "date": "2026-11-18",
+      "package": "WAYFAIRAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 230,
+      "errorCount": 0,
+      "amount": 14357.23,
+      "runErrors": 0,
+      "mailCount": 5
+    },
+    {
+      "date": "2026-11-18",
+      "package": "AEMirrorAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 195,
+      "errorCount": 0,
+      "amount": 238561.59,
+      "runErrors": 0,
+      "mailCount": 12
+    },
+    {
+      "date": "2026-11-18",
+      "package": "DropShipFTPAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 1,
+      "errorCount": 0,
+      "amount": 18.82,
+      "runErrors": 0,
+      "mailCount": 1
+    },
+    {
+      "date": "2026-11-19",
+      "package": "EDI810",
+      "kind": "SUCCESS",
+      "successCount": 257,
+      "errorCount": 821,
+      "amount": 0,
+      "runErrors": 0,
+      "mailCount": 4
+    },
+    {
+      "date": "2026-11-19",
+      "package": "EDI856",
+      "kind": "SUCCESS",
+      "successCount": 371,
+      "errorCount": 120,
+      "amount": 0,
+      "runErrors": 0,
+      "mailCount": 8
+    },
+    {
+      "date": "2026-11-19",
+      "package": "AEMirrorAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 250,
+      "errorCount": 0,
+      "amount": 217362.7135,
+      "runErrors": 0,
+      "mailCount": 16
+    },
+    {
+      "date": "2026-11-19",
+      "package": "EDIAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 310,
+      "errorCount": 0,
+      "amount": 10613.929999999998,
+      "runErrors": 0,
+      "mailCount": 16
+    },
+    {
+      "date": "2026-11-19",
+      "package": "DropShipAmazonAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 386,
+      "errorCount": 0,
+      "amount": 4451.290000000001,
+      "runErrors": 0,
+      "mailCount": 15
+    },
+    {
+      "date": "2026-11-19",
+      "package": "DropShipChannelAdvisorAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 131,
+      "errorCount": 0,
+      "amount": 1359.7324,
+      "runErrors": 0,
+      "mailCount": 15
+    },
+    {
+      "date": "2026-11-19",
+      "package": "WAYFAIRAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 255,
+      "errorCount": 0,
+      "amount": 17273.68,
+      "runErrors": 0,
+      "mailCount": 5
+    },
+    {
+      "date": "2026-11-19",
+      "package": "DropShipFTPAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 1,
+      "errorCount": 0,
+      "amount": 20.63,
+      "runErrors": 0,
+      "mailCount": 1
+    },
+    {
+      "date": "2026-11-20",
+      "package": "EDI810",
+      "kind": "SUCCESS",
+      "successCount": 277,
+      "errorCount": 824,
+      "amount": 0,
+      "runErrors": 0,
+      "mailCount": 4
+    },
+    {
+      "date": "2026-11-20",
+      "package": "EDI856",
+      "kind": "SUCCESS",
+      "successCount": 397,
+      "errorCount": 120,
+      "amount": 0,
+      "runErrors": 0,
+      "mailCount": 8
+    },
+    {
+      "date": "2026-11-20",
+      "package": "AEMirrorAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 219,
+      "errorCount": 0,
+      "amount": 225369.2775,
+      "runErrors": 0,
+      "mailCount": 16
+    },
+    {
+      "date": "2026-11-20",
+      "package": "EDIAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 433,
+      "errorCount": 0,
+      "amount": 14615.859999999999,
+      "runErrors": 0,
+      "mailCount": 16
+    },
+    {
+      "date": "2026-11-20",
+      "package": "DropShipAmazonAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 348,
+      "errorCount": 0,
+      "amount": 4459.726000000001,
+      "runErrors": 0,
+      "mailCount": 15
+    },
+    {
+      "date": "2026-11-20",
+      "package": "DropShipChannelAdvisorAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 188,
+      "errorCount": 0,
+      "amount": 2021.6696000000002,
+      "runErrors": 0,
+      "mailCount": 14
+    },
+    {
+      "date": "2026-11-20",
+      "package": "WAYFAIRAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 288,
+      "errorCount": 0,
+      "amount": 18505.14,
+      "runErrors": 0,
+      "mailCount": 5
+    },
+    {
+      "date": "2026-11-20",
+      "package": "DropShipFTPAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 1,
+      "errorCount": 0,
+      "amount": 33.22,
+      "runErrors": 0,
+      "mailCount": 1
+    },
+    {
+      "date": "2026-11-21",
+      "package": "EDI810",
+      "kind": "SUCCESS",
+      "successCount": 39,
+      "errorCount": 824,
+      "amount": 0,
+      "runErrors": 0,
+      "mailCount": 4
+    },
+    {
+      "date": "2026-11-21",
+      "package": "EDI856",
+      "kind": "SUCCESS",
+      "successCount": 39,
+      "errorCount": 120,
+      "amount": 0,
+      "runErrors": 0,
+      "mailCount": 8
+    },
+    {
+      "date": "2026-11-21",
+      "package": "EDIAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 580,
+      "errorCount": 0,
+      "amount": 18518.77,
+      "runErrors": 0,
+      "mailCount": 16
+    },
+    {
+      "date": "2026-11-21",
+      "package": "DropShipAmazonAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 428,
+      "errorCount": 0,
+      "amount": 4631.164,
+      "runErrors": 0,
+      "mailCount": 15
+    },
+    {
+      "date": "2026-11-21",
+      "package": "DropShipChannelAdvisorAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 200,
+      "errorCount": 0,
+      "amount": 1831.3229000000006,
+      "runErrors": 0,
+      "mailCount": 15
+    },
+    {
+      "date": "2026-11-21",
+      "package": "AEMirrorAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 48,
+      "errorCount": 0,
+      "amount": 36747.715899999996,
+      "runErrors": 0,
+      "mailCount": 11
+    },
+    {
+      "date": "2026-11-21",
+      "package": "WAYFAIRAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 322,
+      "errorCount": 0,
+      "amount": 22687.809999999998,
+      "runErrors": 0,
+      "mailCount": 5
+    },
+    {
+      "date": "2026-11-22",
+      "package": "EDI810",
+      "kind": "SUCCESS",
+      "successCount": 0,
+      "errorCount": 824,
+      "amount": 0,
+      "runErrors": 0,
+      "mailCount": 4
+    },
+    {
+      "date": "2026-11-22",
+      "package": "EDI856",
+      "kind": "SUCCESS",
+      "successCount": 0,
+      "errorCount": 105,
+      "amount": 0,
+      "runErrors": 0,
+      "mailCount": 7
+    },
+    {
+      "date": "2026-11-22",
+      "package": "AEMirrorAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 30,
+      "errorCount": 0,
+      "amount": 24772.865,
+      "runErrors": 0,
+      "mailCount": 14
+    },
+    {
+      "date": "2026-11-22",
+      "package": "EDIAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 690,
+      "errorCount": 0,
+      "amount": 24514.199999999997,
+      "runErrors": 0,
+      "mailCount": 16
+    },
+    {
+      "date": "2026-11-22",
+      "package": "DropShipAmazonAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 447,
+      "errorCount": 0,
+      "amount": 4329.875,
+      "runErrors": 0,
+      "mailCount": 15
+    },
+    {
+      "date": "2026-11-22",
+      "package": "DropShipChannelAdvisorAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 260,
+      "errorCount": 0,
+      "amount": 2784.4912,
+      "runErrors": 0,
+      "mailCount": 15
+    },
+    {
+      "date": "2026-11-22",
+      "package": "WAYFAIRAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 337,
+      "errorCount": 0,
+      "amount": 22016.86,
+      "runErrors": 0,
+      "mailCount": 5
+    },
+    {
+      "date": "2026-11-22",
+      "package": "DropShipFTPAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 1,
+      "errorCount": 0,
+      "amount": 20.63,
+      "runErrors": 0,
+      "mailCount": 1
+    },
+    {
+      "date": "2026-11-23",
+      "package": "EDI810",
+      "kind": "SUCCESS",
+      "successCount": 511,
+      "errorCount": 828,
+      "amount": 0,
+      "runErrors": 0,
+      "mailCount": 4
+    },
+    {
+      "date": "2026-11-23",
+      "package": "EDI856",
+      "kind": "SUCCESS",
+      "successCount": 1154,
+      "errorCount": 105,
+      "amount": 0,
+      "runErrors": 0,
+      "mailCount": 7
+    },
+    {
+      "date": "2026-11-23",
+      "package": "AEMirrorAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 224,
+      "errorCount": 0,
+      "amount": 212473.1135,
+      "runErrors": 0,
+      "mailCount": 16
+    },
+    {
+      "date": "2026-11-23",
+      "package": "EDIAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 557,
+      "errorCount": 0,
+      "amount": 18166.13,
+      "runErrors": 0,
+      "mailCount": 16
+    },
+    {
+      "date": "2026-11-23",
+      "package": "DropShipAmazonAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 457,
+      "errorCount": 0,
+      "amount": 5910.7300000000005,
+      "runErrors": 0,
+      "mailCount": 15
+    },
+    {
+      "date": "2026-11-23",
+      "package": "DropShipChannelAdvisorAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 219,
+      "errorCount": 0,
+      "amount": 2072.9759000000004,
+      "runErrors": 0,
+      "mailCount": 13
+    },
+    {
+      "date": "2026-11-23",
+      "package": "WAYFAIRAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 326,
+      "errorCount": 0,
+      "amount": 20890.760000000002,
+      "runErrors": 0,
+      "mailCount": 5
+    },
+    {
+      "date": "2026-11-23",
+      "package": "DropShipFTPAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 1,
+      "errorCount": 0,
+      "amount": 7.51,
+      "runErrors": 0,
+      "mailCount": 1
+    },
+    {
+      "date": "2026-11-24",
+      "package": "EDI810",
+      "kind": "SUCCESS",
+      "successCount": 600,
+      "errorCount": 840,
+      "amount": 0,
+      "runErrors": 0,
+      "mailCount": 4
+    },
+    {
+      "date": "2026-11-24",
+      "package": "EDI856",
+      "kind": "SUCCESS",
+      "successCount": 886,
+      "errorCount": 105,
+      "amount": 0,
+      "runErrors": 0,
+      "mailCount": 7
+    },
+    {
+      "date": "2026-11-24",
+      "package": "AEMirrorAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 239,
+      "errorCount": 0,
+      "amount": 264849.6725,
+      "runErrors": 0,
+      "mailCount": 15
+    },
+    {
+      "date": "2026-11-24",
+      "package": "EDIAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 379,
+      "errorCount": 0,
+      "amount": 11333.94,
+      "runErrors": 0,
+      "mailCount": 16
+    },
+    {
+      "date": "2026-11-24",
+      "package": "DropShipAmazonAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 365,
+      "errorCount": 0,
+      "amount": 4735.08,
+      "runErrors": 0,
+      "mailCount": 15
+    },
+    {
+      "date": "2026-11-24",
+      "package": "DropShipChannelAdvisorAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 233,
+      "errorCount": 0,
+      "amount": 1904.5271,
+      "runErrors": 0,
+      "mailCount": 12
+    },
+    {
+      "date": "2026-11-24",
+      "package": "WAYFAIRAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 271,
+      "errorCount": 0,
+      "amount": 21376.82,
+      "runErrors": 0,
+      "mailCount": 5
+    },
+    {
+      "date": "2026-11-24",
+      "package": "DropShipFTPAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 1,
+      "errorCount": 0,
+      "amount": 7.51,
+      "runErrors": 0,
+      "mailCount": 1
+    },
+    {
+      "date": "2026-11-25",
+      "package": "EDI810",
+      "kind": "SUCCESS",
+      "successCount": 342,
+      "errorCount": 844,
+      "amount": 0,
+      "runErrors": 0,
+      "mailCount": 4
+    },
+    {
+      "date": "2026-11-25",
+      "package": "EDI856",
+      "kind": "SUCCESS",
+      "successCount": 495,
+      "errorCount": 105,
+      "amount": 0,
+      "runErrors": 0,
+      "mailCount": 7
+    },
+    {
+      "date": "2026-11-25",
+      "package": "AEMirrorAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 180,
+      "errorCount": 0,
+      "amount": 130098.50349999999,
+      "runErrors": 0,
+      "mailCount": 16
+    },
+    {
+      "date": "2026-11-25",
+      "package": "EDIAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 442,
+      "errorCount": 0,
+      "amount": 14175.249999999998,
+      "runErrors": 0,
+      "mailCount": 16
+    },
+    {
+      "date": "2026-11-25",
+      "package": "DropShipAmazonAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 401,
+      "errorCount": 0,
+      "amount": 5215.865,
+      "runErrors": 0,
+      "mailCount": 15
+    },
+    {
+      "date": "2026-11-25",
+      "package": "DropShipChannelAdvisorAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 188,
+      "errorCount": 0,
+      "amount": 1977.3053999999997,
+      "runErrors": 0,
+      "mailCount": 11
+    },
+    {
+      "date": "2026-11-25",
+      "package": "WAYFAIRAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 263,
+      "errorCount": 0,
+      "amount": 21017.229999999996,
+      "runErrors": 0,
+      "mailCount": 5
+    },
+    {
+      "date": "2026-11-26",
+      "package": "EDI810",
+      "kind": "SUCCESS",
+      "successCount": 17,
+      "errorCount": 848,
+      "amount": 0,
+      "runErrors": 0,
+      "mailCount": 4
+    },
+    {
+      "date": "2026-11-26",
+      "package": "EDI856",
+      "kind": "SUCCESS",
+      "successCount": 15,
+      "errorCount": 105,
+      "amount": 0,
+      "runErrors": 0,
+      "mailCount": 7
+    },
+    {
+      "date": "2026-11-26",
+      "package": "AEMirrorAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 46,
+      "errorCount": 0,
+      "amount": 42015.1496,
+      "runErrors": 0,
+      "mailCount": 13
+    },
+    {
+      "date": "2026-11-26",
+      "package": "EDIAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 510,
+      "errorCount": 0,
+      "amount": 13344.349999999999,
+      "runErrors": 0,
+      "mailCount": 16
+    },
+    {
+      "date": "2026-11-26",
+      "package": "DropShipAmazonAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 461,
+      "errorCount": 0,
+      "amount": 6352.429,
+      "runErrors": 0,
+      "mailCount": 15
+    },
+    {
+      "date": "2026-11-26",
+      "package": "DropShipChannelAdvisorAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 217,
+      "errorCount": 0,
+      "amount": 1990.9306000000001,
+      "runErrors": 0,
+      "mailCount": 13
+    },
+    {
+      "date": "2026-11-26",
+      "package": "WAYFAIRAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 260,
+      "errorCount": 0,
+      "amount": 18103.14,
+      "runErrors": 0,
+      "mailCount": 5
+    },
+    {
+      "date": "2026-11-27",
+      "package": "EDI810",
+      "kind": "SUCCESS",
+      "successCount": 0,
+      "errorCount": 848,
+      "amount": 0,
+      "runErrors": 0,
+      "mailCount": 4
+    },
+    {
+      "date": "2026-11-27",
+      "package": "EDI856",
+      "kind": "SUCCESS",
+      "successCount": 21,
+      "errorCount": 105,
+      "amount": 0,
+      "runErrors": 0,
+      "mailCount": 7
+    },
+    {
+      "date": "2026-11-27",
+      "package": "AEMirrorAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 83,
+      "errorCount": 0,
+      "amount": 45736.145000000004,
+      "runErrors": 0,
+      "mailCount": 14
+    },
+    {
+      "date": "2026-11-27",
+      "package": "EDIAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 4975,
+      "errorCount": 0,
+      "amount": 1198650.9700000002,
+      "runErrors": 0,
+      "mailCount": 16
+    },
+    {
+      "date": "2026-11-27",
+      "package": "DropShipAmazonAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 959,
+      "errorCount": 0,
+      "amount": 11121.343,
+      "runErrors": 0,
+      "mailCount": 15
+    },
+    {
+      "date": "2026-11-27",
+      "package": "DropShipChannelAdvisorAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 554,
+      "errorCount": 0,
+      "amount": 5339.163200000001,
+      "runErrors": 0,
+      "mailCount": 12
+    },
+    {
+      "date": "2026-11-27",
+      "package": "WAYFAIRAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 568,
+      "errorCount": 0,
+      "amount": 37290.32,
+      "runErrors": 0,
+      "mailCount": 5
+    },
+    {
+      "date": "2026-11-28",
+      "package": "EDI810",
+      "kind": "SUCCESS",
+      "successCount": 529,
+      "errorCount": 851,
+      "amount": 0,
+      "runErrors": 0,
+      "mailCount": 4
+    },
+    {
+      "date": "2026-11-28",
+      "package": "EDI856",
+      "kind": "SUCCESS",
+      "successCount": 1040,
+      "errorCount": 113,
+      "amount": 0,
+      "runErrors": 0,
+      "mailCount": 7
+    },
+    {
+      "date": "2026-11-28",
+      "package": "AEMirrorAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 42,
+      "errorCount": 0,
+      "amount": 22118.4275,
+      "runErrors": 0,
+      "mailCount": 13
+    },
+    {
+      "date": "2026-11-28",
+      "package": "EDIAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 1074,
+      "errorCount": 0,
+      "amount": 33648.439999999995,
+      "runErrors": 0,
+      "mailCount": 16
+    },
+    {
+      "date": "2026-11-28",
+      "package": "DropShipAmazonAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 1065,
+      "errorCount": 0,
+      "amount": 10523.91,
+      "runErrors": 0,
+      "mailCount": 15
+    },
+    {
+      "date": "2026-11-28",
+      "package": "DropShipChannelAdvisorAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 607,
+      "errorCount": 0,
+      "amount": 5142.3299,
+      "runErrors": 0,
+      "mailCount": 9
+    },
+    {
+      "date": "2026-11-28",
+      "package": "WAYFAIRAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 625,
+      "errorCount": 0,
+      "amount": 40303.93,
+      "runErrors": 0,
+      "mailCount": 5
+    },
+    {
+      "date": "2026-11-29",
+      "package": "EDI810",
+      "kind": "SUCCESS",
+      "successCount": 477,
+      "errorCount": 857,
+      "amount": 0,
+      "runErrors": 0,
+      "mailCount": 4
+    },
+    {
+      "date": "2026-11-29",
+      "package": "EDI856",
+      "kind": "SUCCESS",
+      "successCount": 856,
+      "errorCount": 119,
+      "amount": 0,
+      "runErrors": 0,
+      "mailCount": 7
+    },
+    {
+      "date": "2026-11-29",
+      "package": "AEMirrorAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 46,
+      "errorCount": 0,
+      "amount": 18874.1495,
+      "runErrors": 0,
+      "mailCount": 12
+    },
+    {
+      "date": "2026-11-29",
+      "package": "EDIAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 1075,
+      "errorCount": 0,
+      "amount": 29944.825,
+      "runErrors": 0,
+      "mailCount": 16
+    },
+    {
+      "date": "2026-11-29",
+      "package": "DropShipAmazonAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 1213,
+      "errorCount": 0,
+      "amount": 12348.180999999997,
+      "runErrors": 0,
+      "mailCount": 15
+    },
+    {
+      "date": "2026-11-29",
+      "package": "DropShipChannelAdvisorAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 480,
+      "errorCount": 0,
+      "amount": 4169.6773,
+      "runErrors": 0,
+      "mailCount": 9
+    },
+    {
+      "date": "2026-11-29",
+      "package": "WAYFAIRAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 505,
+      "errorCount": 0,
+      "amount": 32222.209999999995,
+      "runErrors": 0,
+      "mailCount": 5
+    },
+    {
+      "date": "2026-11-30",
+      "package": "EDI810",
+      "kind": "SUCCESS",
+      "successCount": 704,
+      "errorCount": 865,
+      "amount": 0,
+      "runErrors": 0,
+      "mailCount": 4
+    },
+    {
+      "date": "2026-11-30",
+      "package": "EDI856",
+      "kind": "SUCCESS",
+      "successCount": 1466,
+      "errorCount": 170,
+      "amount": 0,
+      "runErrors": 0,
+      "mailCount": 10
+    },
+    {
+      "date": "2026-11-30",
+      "package": "AEMirrorAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 268,
+      "errorCount": 0,
+      "amount": 369979.46579999995,
+      "runErrors": 0,
+      "mailCount": 16
+    },
+    {
+      "date": "2026-11-30",
+      "package": "EDIAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 1757,
+      "errorCount": 0,
+      "amount": 117581.61,
+      "runErrors": 0,
+      "mailCount": 16
+    },
+    {
+      "date": "2026-11-30",
+      "package": "DropShipAmazonAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 1525,
+      "errorCount": 0,
+      "amount": 14848.244999999999,
+      "runErrors": 0,
+      "mailCount": 15
+    },
+    {
+      "date": "2026-11-30",
+      "package": "DropShipChannelAdvisorAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 470,
+      "errorCount": 0,
+      "amount": 3927.4703999999997,
+      "runErrors": 0,
+      "mailCount": 9
+    },
+    {
+      "date": "2026-11-30",
+      "package": "WAYFAIRAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 552,
+      "errorCount": 0,
+      "amount": 32699.41,
+      "runErrors": 0,
+      "mailCount": 5
+    },
+    {
+      "date": "2026-12-01",
+      "package": "EDI856",
+      "kind": "SUCCESS",
+      "successCount": 1499,
+      "errorCount": 225,
+      "amount": 0,
+      "runErrors": 0,
+      "mailCount": 9
+    },
+    {
+      "date": "2026-12-01",
+      "package": "EDI810",
+      "kind": "SUCCESS",
+      "successCount": 904,
+      "errorCount": 874,
+      "amount": 0,
+      "runErrors": 0,
+      "mailCount": 4
+    },
+    {
+      "date": "2026-12-01",
+      "package": "AEMirrorAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 279,
+      "errorCount": 0,
+      "amount": 365538.875,
+      "runErrors": 0,
+      "mailCount": 16
+    },
+    {
+      "date": "2026-12-01",
+      "package": "EDIAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 1484,
+      "errorCount": 0,
+      "amount": 37784.240000000005,
+      "runErrors": 0,
+      "mailCount": 16
+    },
+    {
+      "date": "2026-12-01",
+      "package": "DropShipAmazonAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 1278,
+      "errorCount": 0,
+      "amount": 11599.071999999998,
+      "runErrors": 0,
+      "mailCount": 15
+    },
+    {
+      "date": "2026-12-01",
+      "package": "DropShipChannelAdvisorAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 708,
+      "errorCount": 0,
+      "amount": 6434.642,
+      "runErrors": 0,
+      "mailCount": 9
+    },
+    {
+      "date": "2026-12-01",
+      "package": "WAYFAIRAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 497,
+      "errorCount": 0,
+      "amount": 30032.57,
+      "runErrors": 0,
+      "mailCount": 5
+    },
+    {
+      "date": "2026-12-02",
+      "package": "EDI810",
+      "kind": "SUCCESS",
+      "successCount": 733,
+      "errorCount": 877,
+      "amount": 0,
+      "runErrors": 0,
+      "mailCount": 4
+    },
+    {
+      "date": "2026-12-02",
+      "package": "EDI856",
+      "kind": "SUCCESS",
+      "successCount": 1007,
+      "errorCount": 200,
+      "amount": 0,
+      "runErrors": 0,
+      "mailCount": 8
+    },
+    {
+      "date": "2026-12-02",
+      "package": "EDIAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 904,
+      "errorCount": 0,
+      "amount": 25069.85,
+      "runErrors": 0,
+      "mailCount": 16
+    },
+    {
+      "date": "2026-12-02",
+      "package": "DropShipAmazonAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 961,
+      "errorCount": 0,
+      "amount": 9170.28,
+      "runErrors": 0,
+      "mailCount": 15
+    },
+    {
+      "date": "2026-12-02",
+      "package": "DropShipChannelAdvisorAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 429,
+      "errorCount": 0,
+      "amount": 4061.5444,
+      "runErrors": 0,
+      "mailCount": 9
+    },
+    {
+      "date": "2026-12-02",
+      "package": "AEMirrorAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 186,
+      "errorCount": 0,
+      "amount": 291066.74,
+      "runErrors": 0,
+      "mailCount": 15
+    },
+    {
+      "date": "2026-12-02",
+      "package": "WAYFAIRAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 323,
+      "errorCount": 0,
+      "amount": 19453.97,
+      "runErrors": 0,
+      "mailCount": 5
+    },
+    {
+      "date": "2026-12-03",
+      "package": "EDI810",
+      "kind": "SUCCESS",
+      "successCount": 641,
+      "errorCount": 876,
+      "amount": 0,
+      "runErrors": 0,
+      "mailCount": 4
+    },
+    {
+      "date": "2026-12-03",
+      "package": "EDI856",
+      "kind": "SUCCESS",
+      "successCount": 1276,
+      "errorCount": 175,
+      "amount": 0,
+      "runErrors": 0,
+      "mailCount": 7
+    },
+    {
+      "date": "2026-12-03",
+      "package": "AEMirrorAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 108,
+      "errorCount": 0,
+      "amount": 84674.248,
+      "runErrors": 0,
+      "mailCount": 15
+    },
+    {
+      "date": "2026-12-03",
+      "package": "EDIAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 1101,
+      "errorCount": 0,
+      "amount": 31636.309999999998,
+      "runErrors": 0,
+      "mailCount": 16
+    },
+    {
+      "date": "2026-12-03",
+      "package": "DropShipAmazonAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 939,
+      "errorCount": 0,
+      "amount": 9897.494999999999,
+      "runErrors": 0,
+      "mailCount": 15
+    },
+    {
+      "date": "2026-12-03",
+      "package": "DropShipChannelAdvisorAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 327,
+      "errorCount": 0,
+      "amount": 2682.2708999999995,
+      "runErrors": 0,
+      "mailCount": 9
+    },
+    {
+      "date": "2026-12-03",
+      "package": "WAYFAIRAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 275,
+      "errorCount": 0,
+      "amount": 17379.09,
+      "runErrors": 0,
+      "mailCount": 5
+    },
+    {
+      "date": "2026-12-04",
+      "package": "EDI810",
+      "kind": "SUCCESS",
+      "successCount": 882,
+      "errorCount": 882,
+      "amount": 0,
+      "runErrors": 0,
+      "mailCount": 4
+    },
+    {
+      "date": "2026-12-04",
+      "package": "EDI856",
+      "kind": "SUCCESS",
+      "successCount": 1232,
+      "errorCount": 175,
+      "amount": 0,
+      "runErrors": 0,
+      "mailCount": 7
+    },
+    {
+      "date": "2026-12-04",
+      "package": "AEMirrorAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 90,
+      "errorCount": 0,
+      "amount": 76166.97999999998,
+      "runErrors": 0,
+      "mailCount": 12
+    },
+    {
+      "date": "2026-12-04",
+      "package": "EDIAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 997,
+      "errorCount": 0,
+      "amount": 30220.540000000005,
+      "runErrors": 0,
+      "mailCount": 16
+    },
+    {
+      "date": "2026-12-04",
+      "package": "DropShipAmazonAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 1114,
+      "errorCount": 0,
+      "amount": 11301.256,
+      "runErrors": 0,
+      "mailCount": 15
+    },
+    {
+      "date": "2026-12-04",
+      "package": "DropShipChannelAdvisorAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 363,
+      "errorCount": 0,
+      "amount": 3505.2781999999997,
+      "runErrors": 0,
+      "mailCount": 9
+    },
+    {
+      "date": "2026-12-04",
+      "package": "WAYFAIRAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 266,
+      "errorCount": 0,
+      "amount": 16687.52,
+      "runErrors": 0,
+      "mailCount": 5
+    },
+    {
+      "date": "2026-12-05",
+      "package": "EDI810",
+      "kind": "SUCCESS",
+      "successCount": 374,
+      "errorCount": 900,
+      "amount": 0,
+      "runErrors": 0,
+      "mailCount": 4
+    },
+    {
+      "date": "2026-12-05",
+      "package": "EDI856",
+      "kind": "SUCCESS",
+      "successCount": 845,
+      "errorCount": 200,
+      "amount": 0,
+      "runErrors": 0,
+      "mailCount": 8
+    },
+    {
+      "date": "2026-12-05",
+      "package": "AEMirrorAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 37,
+      "errorCount": 0,
+      "amount": 33957.875,
+      "runErrors": 0,
+      "mailCount": 10
+    },
+    {
+      "date": "2026-12-05",
+      "package": "EDIAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 1039,
+      "errorCount": 0,
+      "amount": 29785.824999999997,
+      "runErrors": 0,
+      "mailCount": 16
+    },
+    {
+      "date": "2026-12-05",
+      "package": "DropShipAmazonAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 1180,
+      "errorCount": 0,
+      "amount": 10885.442000000001,
+      "runErrors": 0,
+      "mailCount": 15
+    },
+    {
+      "date": "2026-12-05",
+      "package": "DropShipChannelAdvisorAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 360,
+      "errorCount": 0,
+      "amount": 3355.8647,
+      "runErrors": 0,
+      "mailCount": 8
+    },
+    {
+      "date": "2026-12-05",
+      "package": "WAYFAIRAutoConvert",
+      "kind": "ERROR",
+      "successCount": 0,
+      "errorCount": 0,
+      "amount": 0,
+      "runErrors": 1,
+      "mailCount": 1
+    },
+    {
+      "date": "2026-12-05",
+      "package": "WAYFAIRAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 245,
+      "errorCount": 0,
+      "amount": 15369.689999999999,
+      "runErrors": 0,
+      "mailCount": 5
+    },
+    {
+      "date": "2026-12-06",
+      "package": "EDI810",
+      "kind": "SUCCESS",
+      "successCount": 50,
+      "errorCount": 900,
+      "amount": 0,
+      "runErrors": 0,
+      "mailCount": 4
+    },
+    {
+      "date": "2026-12-06",
+      "package": "EDI856",
+      "kind": "SUCCESS",
+      "successCount": 14,
+      "errorCount": 175,
+      "amount": 0,
+      "runErrors": 0,
+      "mailCount": 7
+    },
+    {
+      "date": "2026-12-06",
+      "package": "AEMirrorAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 24,
+      "errorCount": 0,
+      "amount": 16185.002500000002,
+      "runErrors": 0,
+      "mailCount": 9
+    },
+    {
+      "date": "2026-12-06",
+      "package": "EDIAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 1427,
+      "errorCount": 0,
+      "amount": 39839.159999999996,
+      "runErrors": 0,
+      "mailCount": 16
+    },
+    {
+      "date": "2026-12-06",
+      "package": "DropShipAmazonAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 1033,
+      "errorCount": 0,
+      "amount": 8786.049,
+      "runErrors": 0,
+      "mailCount": 14
+    },
+    {
+      "date": "2026-12-06",
+      "package": "DropShipChannelAdvisorAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 406,
+      "errorCount": 0,
+      "amount": 4019.2878,
+      "runErrors": 0,
+      "mailCount": 12
+    },
+    {
+      "date": "2026-12-06",
+      "package": "WAYFAIRAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 277,
+      "errorCount": 0,
+      "amount": 17752.77,
+      "runErrors": 0,
+      "mailCount": 5
+    },
+    {
+      "date": "2026-12-07",
+      "package": "EDI810",
+      "kind": "SUCCESS",
+      "successCount": 684,
+      "errorCount": 903,
+      "amount": 0,
+      "runErrors": 0,
+      "mailCount": 4
+    },
+    {
+      "date": "2026-12-07",
+      "package": "EDI856",
+      "kind": "SUCCESS",
+      "successCount": 1563,
+      "errorCount": 225,
+      "amount": 0,
+      "runErrors": 0,
+      "mailCount": 9
+    },
+    {
+      "date": "2026-12-07",
+      "package": "AEMirrorAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 167,
+      "errorCount": 0,
+      "amount": 152662.38249999998,
+      "runErrors": 0,
+      "mailCount": 15
+    },
+    {
+      "date": "2026-12-07",
+      "package": "EDIAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 1393,
+      "errorCount": 0,
+      "amount": 38429.57,
+      "runErrors": 0,
+      "mailCount": 16
+    },
+    {
+      "date": "2026-12-07",
+      "package": "DropShipAmazonAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 919,
+      "errorCount": 0,
+      "amount": 7275.056,
+      "runErrors": 0,
+      "mailCount": 15
+    },
+    {
+      "date": "2026-12-07",
+      "package": "DropShipChannelAdvisorAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 477,
+      "errorCount": 0,
+      "amount": 4576.99,
+      "runErrors": 0,
+      "mailCount": 9
+    },
+    {
+      "date": "2026-12-07",
+      "package": "WAYFAIRAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 272,
+      "errorCount": 0,
+      "amount": 20537.86,
+      "runErrors": 0,
+      "mailCount": 5
+    }
+  ]
 }
