@@ -34,7 +34,7 @@
       <div class="content">
         <section class="heading"><div><h1 id="pageTitle">订单转换运营看板</h1><p id="pageSub">追踪各渠道订单导入表现与自动转换任务状态</p></div><div class="controls"><select id="range" class="select"><option value="5">最近 5 天</option><option value="7">最近 7 天</option><option value="14">最近 14 天</option><option value="30">最近 30 天</option></select><button class="button" id="refresh">↻　刷新数据</button></div></section>
         <section class="cards">
-          <article class="card"><div class="card-top"><span>导入订单 PO</span><span class="card-icon">▤</span></div><div class="metric" id="total">1,284</div><div class="meta"><span class="up">↑ 12.8%</span>　较上一周期</div></article>
+          <article class="card"><div class="card-top"><span>导入订单 PO</span><span class="card-icon">▤</span></div><div class="metric" id="total">1,284</div><div class="meta" id="totalMeta"><span class="up">↑ 12.8%</span>　较上一周期</div></article>
           <article class="card"><div class="card-top"><span>成功 PO</span><span class="card-icon" style="background:#eaf8f2;color:#16a673">✓</span></div><div class="metric" id="successTotal">1,249</div><div class="meta" id="successMeta"><span class="up">97.3%</span>　整体成功率</div></article>
           <article class="card"><div class="card-top"><span>失败 PO</span><span class="card-icon" style="background:#fff0ef;color:#e45454">!</span></div><div class="metric" id="failedTotal">35</div><div class="meta" id="failureMeta"><span class="down">2.7%</span>　失败率 · 需关注</div></article>
           <article class="card"><div class="card-top"><span>成功订单金额</span><span class="card-icon" style="background:#fff6e5;color:#d68a18">$</span></div><div class="metric" id="runsTotal">$0</div><div class="meta" id="amountMeta">来自邮件 SuccessOrderAmount</div></article>
@@ -70,7 +70,64 @@ const runs=[
 ];
 const viewInfo={overview:['运营总览','订单转换运营看板','追踪各渠道订单导入表现、EDI 信息与运行状态'],orders:['订单导入','订单导入监控','按邮件主题中的 Package 分类订单来源与导入结果'],edi810:['EDI810 · Invoice','Invoice 信息监控','统计订单 Invoice 信息的获取成功数与失败数'],edi856:['EDI856 · Shipment','Shipment 信息监控','统计订单 Shipment 信息的获取成功数与失败数'],errors:['运行错误','任务运行错误','查看 ERROR 邮件及 SSIS 程序包运行错误']};
 let currentView='overview';const lowerHeaders=Array.from(document.querySelectorAll('.lower .panel thead tr')),defaultLowerHeaders=lowerHeaders.map(row=>row.innerHTML),lowerSubtitles=document.querySelectorAll('.lower .panel-sub');
-function setView(key){currentView=key;const [label,title,sub]=viewInfo[key];document.querySelectorAll('.nav-item[data-view]').forEach(n=>n.classList.toggle('active',n.dataset.view===key));document.getElementById('crumb').textContent=`工作区　/　${label}`;document.getElementById('pageTitle').textContent=title;document.getElementById('pageSub').textContent=sub;const cardLabels=key==='edi810'||key==='edi856'?['成功获取数','获取成功','获取失败','邮件数量']:key==='errors'?['错误邮件数','涉及任务数','错误总数','邮件数量']:['订单 PO 数','成功 PO','订单失败 PO','成功订单金额'];document.querySelectorAll('.card-top span:first-child').forEach((n,i)=>n.textContent=cardLabels[i]);document.querySelector('.charts .panel-title').textContent=key==='edi810'?'每日 EDI810 Invoice 结果':key==='edi856'?'每日 EDI856 Shipment 结果':key==='errors'?'每日任务运行错误':key==='orders'?'每日订单导入趋势':'每日运行趋势';document.querySelector('.charts .panel-sub').textContent=key==='edi810'||key==='edi856'?'按邮件正文中的 SuccessCount 与 ErrorCount 汇总':key==='errors'?'只统计主题为 ERROR 的程序包运行邮件':'按邮件主题中的 Package 分类汇总';if(key==='overview'||key==='orders')document.querySelector('.charts .panel-sub').textContent='\u8ba2\u5355 PO \u7edf\u8ba1\u4e0d\u542b EDI810/EDI856\uff1b\u8be6\u60c5\u89c1\u5bf9\u5e94\u83dc\u5355';document.querySelector('.lower .panel-title').textContent=key==='errors'?'错误邮件中的程序包':'渠道表现';if(key==='errors'){lowerHeaders[0].innerHTML='<th>\u7a0b\u5e8f\u5305</th><th>ERROR \u90ae\u4ef6\u6570</th><th>SSIS Total Errors</th><th>\u6700\u8fd1\u9519\u8bef\u65e5\u671f</th>';lowerHeaders[1].innerHTML='<th>\u7a0b\u5e8f\u5305 / \u4efb\u52a1</th><th>\u6700\u8fd1\u9519\u8bef\u65e5\u671f</th><th>ERROR \u90ae\u4ef6\u6570</th><th>Total Errors</th><th>\u72b6\u6001</th>';lowerSubtitles[0].textContent='\u6309\u7a0b\u5e8f\u5305\u6c47\u603b ERROR \u90ae\u4ef6\u4e0e SSIS \u9519\u8bef\u6570';lowerSubtitles[1].textContent='\u663e\u793a\u4efb\u52a1\u8fd0\u884c\u9519\u8bef\uff0c\u4e0d\u4ee3\u8868\u5931\u8d25 PO';}else{lowerHeaders.forEach((row,i)=>row.innerHTML=defaultLowerHeaders[i]);lowerSubtitles[0].textContent='\u6309\u8ba2\u5355\u91cf\u67e5\u770b\u6e20\u9053\u6210\u529f\u4e0e\u5931\u8d25\u60c5\u51b5';lowerSubtitles[1].textContent='\u6765\u81ea\u81ea\u52a8\u8f6c\u6362\u901a\u77e5\u90ae\u4ef6';}if(window.mailRecords)renderMailRecords(window.mailRecords);}
+function setView(key) {
+  currentView = key;
+  const [label, title, sub] = viewInfo[key];
+  document.querySelectorAll('.nav-item[data-view]').forEach(n => n.classList.toggle('active', n.dataset.view === key));
+  document.getElementById('crumb').textContent = '工作区　/　' + label;
+  document.getElementById('pageTitle').textContent = title;
+  document.getElementById('pageSub').textContent = sub;
+  const isErrorView = key === 'errors';
+  const cardLabels = key === 'edi810' || key === 'edi856'
+    ? ['成功获取数', '获取成功', '获取失败', '邮件数量']
+    : isErrorView
+      ? ['错误邮件数', '涉及程序包数', 'SSIS Total Errors', '筛选期邮件数']
+      : ['订单 PO 数', '成功 PO', '订单失败 PO', '成功订单金额'];
+  document.querySelectorAll('.card-top span:first-child').forEach((n, i) => n.textContent = cardLabels[i]);
+  document.querySelectorAll('.cards .card-icon').forEach((icon, i) => {
+    icon.textContent = isErrorView ? ['✉', '▦', '!', '✉'][i] : ['▤', '✓', '!', '$'][i];
+  });
+  document.querySelector('.charts .panel-title').textContent =
+    key === 'edi810' ? '每日 EDI810 Invoice 结果' :
+    key === 'edi856' ? '每日 EDI856 Shipment 结果' :
+    isErrorView ? '每日错误邮件与 SSIS 错误数' :
+    key === 'orders' ? '每日订单导入趋势' : '每日运行趋势';
+  document.querySelector('.charts .panel-sub').textContent =
+    key === 'edi810' || key === 'edi856' ? '按邮件正文中的 SuccessCount 与 ErrorCount 汇总' :
+    isErrorView ? '按邮件日期统计 ERROR 邮件数和 SSIS Total Errors，不含 PO 指标' :
+    '按邮件主题中的 Package 分类汇总';
+  if (key === 'overview' || key === 'orders') {
+    document.querySelector('.charts .panel-sub').textContent = '订单 PO 统计不含 EDI810/EDI856；详情见对应菜单';
+  }
+  document.querySelectorAll('.charts .panel-title')[1].textContent = isErrorView ? '程序包错误分布' : '渠道订单分布';
+  const metricSelect = document.getElementById('channelMetric');
+  if (isErrorView) {
+    metricSelect.innerHTML = '<option value="runs">ERROR 邮件数</option><option value="runErrors">SSIS Total Errors</option>';
+    metricSelect.value = 'runs';
+    metricSelect.setAttribute('aria-label', '选择错误分布指标');
+    document.querySelector('.charts .legend').innerHTML =
+      '<span><i class="dot" style="background:#4975ee"></i>ERROR 邮件</span><span><i class="dot" style="background:#f08a82"></i>SSIS Total Errors</span>';
+  } else {
+    metricSelect.innerHTML = '<option value="success">成功 PO</option><option value="failed">失败 PO</option>';
+    metricSelect.value = 'success';
+    metricSelect.setAttribute('aria-label', '选择渠道订单指标');
+    document.querySelector('.charts .legend').innerHTML =
+      '<span><i class="dot" style="background:#3767e8"></i>成功 PO</span><span><i class="dot" style="background:#f08a82"></i>失败 PO</span>';
+  }
+  document.querySelector('.lower .panel-title').textContent = isErrorView ? '错误邮件中的程序包' : '渠道表现';
+  if (isErrorView) {
+    lowerHeaders[0].innerHTML = '<th>程序包</th><th>ERROR 邮件数</th><th>SSIS Total Errors</th><th>最近错误日期</th>';
+    lowerHeaders[1].innerHTML = '<th>程序包 / 任务</th><th>最近错误日期</th><th>ERROR 邮件数</th><th>Total Errors</th><th>状态</th>';
+    lowerSubtitles[0].textContent = '按程序包汇总 ERROR 邮件与 SSIS 错误数';
+    lowerSubtitles[1].textContent = '显示任务运行错误，不代表失败 PO';
+  } else {
+    lowerHeaders.forEach((row, i) => row.innerHTML = defaultLowerHeaders[i]);
+    lowerSubtitles[0].textContent = '按订单量查看渠道成功与失败情况';
+    lowerSubtitles[1].textContent = '来自自动转换通知邮件';
+  }
+  if (window.mailRecords) renderMailRecords(window.mailRecords);
+  else if (isErrorView) renderMailRecords([]);
+}
 document.querySelectorAll('.nav-item[data-view]').forEach(n=>n.addEventListener('click',()=>setView(n.dataset.view)));
 const mailModal=document.getElementById('mailModal');document.getElementById('mailSettings').addEventListener('click',()=>mailModal.classList.add('open'));document.getElementById('cancelScan').addEventListener('click',()=>mailModal.classList.remove('open'));mailModal.addEventListener('click',e=>{if(e.target===mailModal)mailModal.classList.remove('open')});
 document.getElementById('scanForm').addEventListener('submit',async e=>{e.preventDefault();const btn=document.getElementById('scanButton'),msg=document.getElementById('scanMessage'),form=new FormData(e.currentTarget);btn.disabled=true;btn.textContent='正在连接…';msg.textContent='正在通过 IMAP SSL 搜索邮件…';msg.style.color='#52627a';try{const res=await fetch('/api/scan',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(form)});const data=await res.json();if(!res.ok)throw new Error(data.error||'连接失败');const range=document.getElementById('range');if(!Array.from(range.options).some(o=>+o.value===data.days)){range.add(new Option(`最近 ${data.days} 天`,String(data.days)))}range.value=String(data.days);window.mailRecords=data.records;renderMailRecords(data.records);document.querySelector('.top-actions .badge').textContent=`● 本地已保存 ${data.totalCount} 封`;document.querySelector('.top-actions .badge').style.cssText='background:#eaf8f2;color:#148b61';document.querySelector('.top-actions span:nth-child(2)').textContent=data.publish.published?'已同步到 GitHub':data.publish.reason==='missing_token'?'尚未设置 GitHub Token':data.publish.reason==='github_http_403'?'Token 缺少新仓库写权限（Contents: Read and write）':data.publish.reason==='github_http_404'?'仓库或数据文件未找到，请检查 GITHUB_REPOSITORY':'GitHub 同步失败：'+data.publish.reason;document.querySelector('.sidebar-foot').innerHTML=`本地数据已保存<br>共 ${data.totalCount} 封 · ${data.days} 天范围`;document.getElementById('dataNote').textContent=`本次读取 ${data.count} 封，累计保存 ${data.totalCount} 封。${data.publish.published?'公开汇总已推送到 GitHub。':'数据仅保存在本机。'}`;msg.style.color=data.publish.published?'#10875f':'#b87913';msg.textContent=`扫描完成并保存到本机；${data.publish.published?'公开汇总已发布。':data.publish.reason==='missing_token'?'未设置 GITHUB_TOKEN，数据仅保存在本机。':data.publish.reason==='github_http_403'?'GitHub 返回 403：请给用于新仓库的 Token 开通 Contents Read and write 权限，重启服务后重试。':'GitHub 发布失败（'+data.publish.reason+'），数据仅保存在本机。'}`;btn.textContent='扫描完成';}catch(err){msg.style.color='#cf4848';msg.textContent=err.message;}finally{btn.disabled=false;if(btn.textContent==='正在连接…')btn.textContent='连接并扫描';if(btn.textContent==='扫描完成')setTimeout(()=>btn.textContent='连接并扫描',1500);}});
@@ -82,14 +139,170 @@ document.getElementById('channelRows').innerHTML=channels.map(c=>`<tr><td><div c
 document.getElementById('runRows').innerHTML=runs.map(r=>`<tr><td><div class="channel"><span class="channel-mark">↗</span>${r.name}</div></td><td>${r.time}</td><td>${r.success}</td><td>${r.failed}</td><td><span class="status ${r.failed?'warning':'success'}">${r.status}</span></td></tr>`).join('');
 Chart.defaults.font.family="'DM Sans','Noto Sans SC',sans-serif";Chart.defaults.color='#8793a5';
 const trend=new Chart(document.getElementById('trendChart'),{type:'bar',data:{labels:days,datasets:[{label:'成功 PO',data:successData,backgroundColor:'#4975ee',borderRadius:4,borderSkipped:false,stack:'orders'},{label:'失败 PO',data:failedData,backgroundColor:'#f08a82',borderRadius:4,borderSkipped:false,stack:'orders'}]},options:{maintainAspectRatio:false,responsive:true,plugins:{legend:{display:false},tooltip:{mode:'index',intersect:false}},scales:{x:{stacked:true,grid:{display:false},border:{display:false}},y:{stacked:true,beginAtZero:true,ticks:{maxTicksLimit:5},grid:{color:'#edf0f4'},border:{display:false}}}}});
-const channelChart=new Chart(document.getElementById('channelChart'),{type:'doughnut',data:{labels:channels.map(x=>x.name.replace('AutoConvert','')),datasets:[{data:channels.map(x=>x.success),backgroundColor:channels.map(x=>x.color),borderWidth:0,hoverOffset:5}]},options:{maintainAspectRatio:false,responsive:true,cutout:'70%',plugins:{legend:{position:'bottom',labels:{usePointStyle:true,pointStyle:'circle',boxWidth:7,padding:14,font:{size:10}}}}}});
+const channelChart = new Chart(document.getElementById('channelChart'), {
+  type: 'doughnut',
+  data: {
+    labels: channels.map(x => x.name.replace('AutoConvert', '')),
+    datasets: [{ data: channels.map(x => x.success), backgroundColor: channels.map(x => x.color), borderWidth: 0, hoverOffset: 5 }]
+  },
+  options: {
+    maintainAspectRatio: false,
+    responsive: true,
+    cutout: '70%',
+    plugins: {
+      legend: { position: 'bottom', labels: { usePointStyle: true, pointStyle: 'circle', boxWidth: 7, padding: 14, font: { size: 10 } } }
+    }
+  },
+  plugins: [{
+    id: 'channelEmptyState',
+    afterDraw(chart) {
+      const values = chart.data.datasets[0]?.data || [];
+      if (values.some(value => Number(value) > 0) || !chart.chartArea) return;
+      const ctx = chart.ctx;
+      ctx.save();
+      ctx.fillStyle = '#8793a5';
+      ctx.font = '13px sans-serif';
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      ctx.fillText('暂无数据', (chart.chartArea.left + chart.chartArea.right) / 2, (chart.chartArea.top + chart.chartArea.bottom) / 2);
+      ctx.restore();
+    }
+  }]
+});
 function renderErrorTables(groups,records){const errorRows=groups.slice().sort((a,b)=>b.runs-a.runs).map(g=>`<tr><td>${g.name}</td><td>${g.runs.toLocaleString()}</td><td>${g.runErrors?g.runErrors.toLocaleString():'—'}</td><td>${g.latestDate?(g.latestDate+'').slice(0,10):'—'}</td></tr>`).join('');document.getElementById('channelRows').innerHTML=errorRows||'<tr><td colspan="4">No ERROR packages</td></tr>';const recent=records.slice().sort((a,b)=>new Date(b.date)-new Date(a.date)).slice(0,8);document.getElementById('runRows').innerHTML=recent.map(r=>`<tr><td><div class="channel"><span class="channel-mark">!</span>${r.package}</div></td><td>${r.date?(r.date+'').slice(0,10):'—'}</td><td>${Number(r.mailCount||1).toLocaleString()}</td><td>${r.runErrors??'—'}</td><td><span class="status failed">ERROR</span></td></tr>`).join('')||'<tr><td colspan="5">No ERROR records</td></tr>';}
-function updateRateMeta(success,failed){const successMeta=document.getElementById('successMeta'),failureMeta=document.getElementById('failureMeta');if(currentView==='errors'){successMeta.textContent='不适用';failureMeta.textContent='任务运行错误';return;}const total=success+failed,sRate=total?(100*success/total).toFixed(1)+'%':'—',fRate=total?(100*failed/total).toFixed(1)+'%':'—',unit=currentView==='edi810'||currentView==='edi856'?'获取':'整体';successMeta.innerHTML=`<span class="up">${sRate}</span>　${unit}成功率`;failureMeta.innerHTML=`<span class="down">${fRate}</span>　${unit}失败率`; }
-function updateChannelChart(groups){const metric=document.getElementById('channelMetric').value,palette=['#3767e8','#18a67a','#f0a43c','#8667d9','#e87971','#56a9c8','#9376b5','#51a6a2'],values=groups.map(g=>Number(g[metric])||0),hasData=values.some(v=>v>0);channelChart.data.labels=hasData?groups.map(g=>g.name.replace(/AutoConvert$/,'')):[metric==='success'?'\u6682\u65e0\u8ba2\u5355\u6210\u529f PO':'\u6682\u65e0\u8ba2\u5355\u5931\u8d25 PO'];channelChart.data.datasets[0].data=hasData?values:[1];channelChart.data.datasets[0].backgroundColor=hasData?groups.map((g,i)=>g.color||palette[i%palette.length]):['#dce3ec'];channelChart.update();document.getElementById('channelMetricDescription').textContent=hasData?(metric==='success'?'\u5404\u6e20\u9053\u6210\u529f PO \u5360\u6bd4':'\u5404\u6e20\u9053\u5931\u8d25 PO \u5360\u6bd4'):(metric==='success'?'\u5f53\u524d\u65e5\u671f\u8303\u56f4\u65e0\u8ba2\u5355\u6210\u529f PO':'\u5f53\u524d\u65e5\u671f\u8303\u56f4\u65e0\u8ba2\u5355\u5931\u8d25 PO');}
+function updateRateMeta(success, failed) {
+  const successMeta = document.getElementById('successMeta');
+  const failureMeta = document.getElementById('failureMeta');
+  if (currentView === 'errors') {
+    successMeta.textContent = '当前日期范围内的独立程序包数';
+    failureMeta.textContent = '错误邮件正文中的 SSIS Total Errors';
+    return;
+  }
+  const total = success + failed;
+  const sRate = total ? (100 * success / total).toFixed(1) + '%' : '—';
+  const fRate = total ? (100 * failed / total).toFixed(1) + '%' : '—';
+  const unit = currentView === 'edi810' || currentView === 'edi856' ? '获取' : '整体';
+  successMeta.innerHTML = '<span class="up">' + sRate + '</span>　' + unit + '成功率';
+  failureMeta.innerHTML = '<span class="down">' + fRate + '</span>　' + unit + '失败率';
+}
+function updateChannelChart(groups) {
+  const metric = document.getElementById('channelMetric').value;
+  const palette = ['#3767e8', '#18a67a', '#f0a43c', '#8667d9', '#e87971', '#56a9c8', '#9376b5', '#51a6a2'];
+  const chartGroups = groups.filter(g => Number(g[metric]) > 0);
+  const hasData = chartGroups.length > 0;
+  channelChart.data.labels = hasData ? chartGroups.map(g => g.name.replace(/AutoConvert$/, '')) : [];
+  channelChart.data.datasets[0].data = chartGroups.map(g => Number(g[metric]));
+  channelChart.data.datasets[0].backgroundColor = chartGroups.map((g, i) => g.color || palette[i % palette.length]);
+  channelChart.update();
+  const description = document.getElementById('channelMetricDescription');
+  if (currentView === 'errors') {
+    description.textContent = hasData
+      ? (metric === 'runs' ? '各程序包 ERROR 邮件数' : '各程序包 SSIS Total Errors')
+      : (metric === 'runs' ? '当前日期范围没有 ERROR 邮件' : '当前日期范围没有 SSIS Total Errors');
+  } else {
+    description.textContent = hasData
+      ? (metric === 'success' ? '各渠道成功 PO 占比' : '各渠道失败 PO 占比')
+      : (metric === 'success' ? '当前日期范围无订单成功 PO' : '当前日期范围无订单失败 PO');
+  }
+}
 document.getElementById('channelMetric').addEventListener('change',()=>{if(window.mailRecords)renderMailRecords(window.mailRecords);else updateChannelChart(channels);});
 
 function renderMailRecords(allRecords){let records=allRecords;if(currentView==='orders'||currentView==='overview')records=allRecords.filter(r=>!/^EDI(?:810|856)$/i.test(r.package));if(currentView==='edi810')records=allRecords.filter(r=>/EDI810/i.test(r.package));if(currentView==='edi856')records=allRecords.filter(r=>/EDI856/i.test(r.package));if(currentView==='errors')records=allRecords.filter(r=>r.kind==='ERROR');const grouped={};for(const r of records){const g=grouped[r.package]||(grouped[r.package]={name:r.package,success:0,failed:0,runs:0,runErrors:0,latestDate:''});g.runs+=r.mailCount||1;g.runErrors+=r.kind==='ERROR'?(r.runErrors||0):0;g.latestDate=!g.latestDate||r.date>g.latestDate?r.date:g.latestDate;g.success+=r.successCount||0;g.failed+=r.errorCount||0;}const groups=Object.values(grouped);const s=sum(groups.map(g=>g.success)),f=sum(groups.map(g=>g.failed)),errRuns=sum(groups.map(g=>g.runErrors)),errorMailCount=sum(records.map(r=>r.mailCount||1));updateRateMeta(s,f);document.getElementById('total').textContent=(currentView==='errors'?errorMailCount:s+f).toLocaleString();document.getElementById('successTotal').textContent=(currentView==='errors'?groups.length:s).toLocaleString();document.getElementById('failedTotal').textContent=(currentView==='errors'?errRuns:f).toLocaleString();document.getElementById('runsTotal').textContent=(currentView==='errors'?errorMailCount:records.length).toLocaleString();const ordered=groups.slice().sort((a,b)=>b.success+b.failed-a.success-a.failed);document.getElementById('channelRows').innerHTML=ordered.map(g=>{const n=g.success+g.failed,rate=n?`${(100*g.success/n).toFixed(1)}%`:'—';return `<tr><td><div class="channel"><span class="channel-mark">${g.name.slice(0,2).toUpperCase()}</span>${g.name}</div></td><td>${(currentView==='errors'?g.runErrors:n).toLocaleString()}</td><td>${(currentView==='errors'?g.runs:g.success).toLocaleString()}</td><td>${(currentView==='errors'?g.runErrors:g.failed).toLocaleString()}</td><td class="rate">${currentView==='errors'?'ERROR':rate}</td></tr>`}).join('')||'<tr><td colspan="5">当前类别没有邮件</td></tr>';const recent=records.slice().sort((a,b)=>new Date(b.date)-new Date(a.date)).slice(0,8);document.getElementById('runRows').innerHTML=recent.map(r=>`<tr><td><div class="channel"><span class="channel-mark">${r.kind==='ERROR'?'!':'✓'}</span>${r.package}</div></td><td>${r.date?new Date(r.date).toLocaleString():''}</td><td>${r.successCount??'—'}</td><td>${r.errorCount??'—'}</td><td><span class="status ${r.kind==='ERROR'?'failed':'success'}">${r.kind}</span></td></tr>`).join('')||'<tr><td colspan="5">当前类别没有邮件</td></tr>';if(currentView==='errors')renderErrorTables(groups,records);updateChannelChart(groups);const byDay={};for(const r of records){if(!r.date)continue;const key=new Date(r.date).toLocaleDateString();const d=byDay[key]||(byDay[key]={s:0,f:0});d.s+=r.successCount||0;d.f+=r.errorCount||0;}const keys=Object.keys(byDay).sort((a,b)=>new Date(a)-new Date(b));trend.data.labels=keys;trend.data.datasets[0].data=keys.map(k=>byDay[k].s);trend.data.datasets[1].data=keys.map(k=>byDay[k].f);trend.update();}
-renderMailRecords = function(allRecords){let records=allRecords;if(currentView==='orders'||currentView==='overview')records=allRecords.filter(r=>!/^EDI(?:810|856)$/i.test(r.package));if(currentView==='edi810')records=allRecords.filter(r=>/EDI810/i.test(r.package));if(currentView==='edi856')records=allRecords.filter(r=>/EDI856/i.test(r.package));if(currentView==='errors')records=allRecords.filter(r=>r.kind==='ERROR');const grouped={};for(const r of records){const g=grouped[r.package]||(grouped[r.package]={name:r.package,success:0,failed:0,amount:0,runs:0,runErrors:0,latestDate:''});g.runs+=r.mailCount||1;g.runErrors+=r.kind==='ERROR'?(r.runErrors||0):0;g.latestDate=!g.latestDate||r.date>g.latestDate?r.date:g.latestDate;g.success+=r.successCount||0;g.failed+=r.errorCount||0;g.amount+=r.amount||0;}const groups=Object.values(grouped);const s=sum(groups.map(g=>g.success)),f=sum(groups.map(g=>g.failed)),errRuns=sum(groups.map(g=>g.runErrors)),amount=sum(groups.map(g=>g.amount)),errorMailCount=sum(records.map(r=>r.mailCount||1));updateRateMeta(s,f);document.getElementById('total').textContent=(currentView==='errors'?errorMailCount:s+f).toLocaleString();document.getElementById('successTotal').textContent=(currentView==='errors'?groups.length:s).toLocaleString();document.getElementById('failedTotal').textContent=(currentView==='errors'?errRuns:f).toLocaleString();document.getElementById('runsTotal').textContent=currentView==='orders'||currentView==='overview'?`$${amount.toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2})}`:records.length.toLocaleString();document.getElementById('amountMeta').textContent=currentView==='orders'||currentView==='overview'?'邮件中的 SuccessOrderAmount 汇总':'当前类别的邮件数量';const ordered=groups.slice().sort((a,b)=>b.success+b.failed-a.success-a.failed);document.getElementById('channelRows').innerHTML=ordered.map(g=>{const n=g.success+g.failed,rate=n?`${(100*g.success/n).toFixed(1)}%`:'—';return `<tr><td><div class="channel"><span class="channel-mark">${g.name.slice(0,2).toUpperCase()}</span>${g.name}</div></td><td>${(currentView==='errors'?g.runErrors:n).toLocaleString()}</td><td>${(currentView==='errors'?g.runs:g.success).toLocaleString()}</td><td>${(currentView==='errors'?g.runErrors:g.failed).toLocaleString()}</td><td class="rate">${currentView==='errors'?'ERROR':rate}</td><td>${g.amount?`$${g.amount.toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2})}`:'—'}</td></tr>`}).join('')||'<tr><td colspan="6">当前类别没有邮件</td></tr>';const recent=records.slice().sort((a,b)=>new Date(b.date)-new Date(a.date)).slice(0,8);document.getElementById('runRows').innerHTML=recent.map(r=>`<tr><td><div class="channel"><span class="channel-mark">${r.kind==='ERROR'?'!':'✓'}</span>${r.package}</div></td><td>${r.date?new Date(r.date).toLocaleString():''}</td><td>${r.successCount??'—'}</td><td>${r.errorCount??'—'}</td><td><span class="status ${r.kind==='ERROR'?'failed':'success'}">${r.kind}</span></td></tr>`).join('')||'<tr><td colspan="5">当前类别没有邮件</td></tr>';if(currentView==='errors')renderErrorTables(groups,records);updateChannelChart(groups);const byDay={};for(const r of records){if(!r.date)continue;const key=new Date(r.date).toLocaleDateString();const d=byDay[key]||(byDay[key]={s:0,f:0,a:0});d.s+=r.successCount||0;d.f+=r.errorCount||0;d.a+=r.amount||0;}const keys=Object.keys(byDay).sort((a,b)=>new Date(a)-new Date(b));trend.data.labels=keys;trend.data.datasets[0].data=keys.map(k=>byDay[k].s);trend.data.datasets[1].data=keys.map(k=>byDay[k].f);trend.update();};
+renderMailRecords = function(allRecords) {
+  const periodEmailCount = sum(allRecords.map(r => Number(r.mailCount || 1)));
+  let records = allRecords;
+  if (currentView === 'orders' || currentView === 'overview') records = allRecords.filter(r => !/^EDI(?:810|856)$/i.test(r.package));
+  if (currentView === 'edi810') records = allRecords.filter(r => /EDI810/i.test(r.package));
+  if (currentView === 'edi856') records = allRecords.filter(r => /EDI856/i.test(r.package));
+  if (currentView === 'errors') records = allRecords.filter(r => r.kind === 'ERROR');
+
+  const grouped = {};
+  for (const r of records) {
+    const g = grouped[r.package] || (grouped[r.package] = { name: r.package, success: 0, failed: 0, amount: 0, runs: 0, runErrors: 0, latestDate: '' });
+    g.runs += Number(r.mailCount || 1);
+    g.runErrors += r.kind === 'ERROR' ? Number(r.runErrors || 0) : 0;
+    g.latestDate = !g.latestDate || r.date > g.latestDate ? r.date : g.latestDate;
+    g.success += Number(r.successCount || 0);
+    g.failed += Number(r.errorCount || 0);
+    g.amount += Number(r.amount || 0);
+  }
+  const groups = Object.values(grouped);
+  const successCount = sum(groups.map(g => g.success));
+  const failedCount = sum(groups.map(g => g.failed));
+  const totalRunErrors = sum(groups.map(g => g.runErrors));
+  const amount = sum(groups.map(g => g.amount));
+  const errorMailCount = sum(records.map(r => Number(r.mailCount || 1)));
+  const isErrorView = currentView === 'errors';
+
+  updateRateMeta(successCount, failedCount);
+  document.getElementById('total').textContent = (isErrorView ? errorMailCount : successCount + failedCount).toLocaleString();
+  document.getElementById('successTotal').textContent = (isErrorView ? groups.length : successCount).toLocaleString();
+  document.getElementById('failedTotal').textContent = (isErrorView ? totalRunErrors : failedCount).toLocaleString();
+  document.getElementById('runsTotal').textContent =
+    currentView === 'orders' || currentView === 'overview'
+      ? '$' + amount.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 })
+      : (isErrorView ? periodEmailCount : sum(records.map(r => Number(r.mailCount || 1)))).toLocaleString();
+
+  const totalMeta = document.getElementById('totalMeta');
+  if (isErrorView) {
+    totalMeta.textContent = '当前日期范围内的 ERROR 邮件数';
+    document.getElementById('amountMeta').textContent = '当前日期范围全部邮件数（含非错误邮件）';
+  } else {
+    totalMeta.innerHTML = '<span class="up">↑ 12.8%</span>　较上一周期';
+    document.getElementById('amountMeta').textContent =
+      currentView === 'orders' || currentView === 'overview' ? '邮件中的 SuccessOrderAmount 汇总' : '当前类别的邮件数量';
+  }
+
+  const ordered = groups.slice().sort((a, b) => b.success + b.failed - a.success - a.failed);
+  document.getElementById('channelRows').innerHTML = ordered.map(g => {
+    const n = g.success + g.failed;
+    const rate = n ? (100 * g.success / n).toFixed(1) + '%' : '—';
+    if (isErrorView) {
+      return '<tr><td><div class="channel"><span class="channel-mark">' + g.name.slice(0, 2).toUpperCase() + '</span>' + g.name +
+        '</div></td><td>' + g.runErrors.toLocaleString() + '</td><td>' + g.runs.toLocaleString() +
+        '</td><td>' + g.runErrors.toLocaleString() + '</td><td class="rate">ERROR</td><td>' +
+        (g.amount ? '$' + g.amount.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 }) : '—') + '</td></tr>';
+    }
+    return '<tr><td><div class="channel"><span class="channel-mark">' + g.name.slice(0, 2).toUpperCase() + '</span>' + g.name +
+      '</div></td><td>' + n.toLocaleString() + '</td><td>' + g.success.toLocaleString() + '</td><td>' +
+      g.failed.toLocaleString() + '</td><td class="rate">' + rate + '</td><td>' +
+      (g.amount ? '$' + g.amount.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 }) : '—') + '</td></tr>';
+  }).join('') || '<tr><td colspan="6">当前类别没有邮件</td></tr>';
+
+  const recent = records.slice().sort((a, b) => new Date(b.date) - new Date(a.date)).slice(0, 8);
+  document.getElementById('runRows').innerHTML = recent.map(r =>
+    '<tr><td><div class="channel"><span class="channel-mark">' + (r.kind === 'ERROR' ? '!' : '✓') + '</span>' + r.package +
+    '</div></td><td>' + (r.date ? new Date(r.date).toLocaleString() : '') + '</td><td>' +
+    (r.successCount ?? '—') + '</td><td>' + (r.errorCount ?? '—') +
+    '</td><td><span class="status ' + (r.kind === 'ERROR' ? 'failed' : 'success') + '">' + r.kind + '</span></td></tr>'
+  ).join('') || '<tr><td colspan="5">当前类别没有邮件</td></tr>';
+
+  if (isErrorView) renderErrorTables(groups, records);
+  updateChannelChart(groups);
+
+  const byDay = {};
+  for (const r of records) {
+    if (!r.date) continue;
+    const key = new Date(r.date).toLocaleDateString();
+    const d = byDay[key] || (byDay[key] = { success: 0, failed: 0, emails: 0, ssisErrors: 0 });
+    if (isErrorView) {
+      d.emails += Number(r.mailCount || 1);
+      d.ssisErrors += Number(r.runErrors || 0);
+    } else {
+      d.success += Number(r.successCount || 0);
+      d.failed += Number(r.errorCount || 0);
+    }
+  }
+  const keys = Object.keys(byDay).sort((a, b) => new Date(a) - new Date(b));
+  trend.data.labels = keys;
+  trend.data.datasets[0].label = isErrorView ? 'ERROR 邮件' : '成功 PO';
+  trend.data.datasets[1].label = isErrorView ? 'SSIS Total Errors' : '失败 PO';
+  trend.data.datasets[0].backgroundColor = '#4975ee';
+  trend.data.datasets[1].backgroundColor = '#f08a82';
+  trend.data.datasets[0].data = keys.map(k => byDay[k][isErrorView ? 'emails' : 'success']);
+  trend.data.datasets[1].data = keys.map(k => byDay[k][isErrorView ? 'ssisErrors' : 'failed']);
+  trend.update();
+};
 function rangeStartKey(days){const d=new Date();d.setHours(0,0,0,0);d.setDate(d.getDate()-days+1);return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;}function recordsInRange(records,days){const start=rangeStartKey(days);return records.filter(r=>(r.date||'').slice(0,10)>=start);}function emailCountInRange(records,days){return recordsInRange(records,days).reduce((n,r)=>n+(r.mailCount||1),0);}const renderByCategory=renderMailRecords;renderMailRecords=function(records){renderByCategory(recordsInRange(records,+document.getElementById('range').value));};
 document.getElementById('range').addEventListener('change',e=>{if(window.mailRecords)renderMailRecords(window.mailRecords)});
 fetch('/api/data').then(r=>r.json()).then(data=>{if(data.records&&data.records.length){const range=document.getElementById('range'),days=Number(data.displayDays||5);if(!Array.from(range.options).some(o=>+o.value===days))range.add(new Option(`最近 ${days} 天`,String(days)));range.value=String(days);window.mailRecords=data.records;renderMailRecords(data.records);document.querySelector('.top-actions .badge').textContent=`● 最近 ${days} 天：${emailCountInRange(data.records,days)} 封邮件`;document.querySelector('.top-actions span:nth-child(2)').textContent=data.updatedAt?`更新于 ${new Date(data.updatedAt).toLocaleString()}`:'本机数据集';document.getElementById('dataNote').textContent=`已载入本机数据集，共 ${data.records.length} 封邮件。数据来源为 flagalert 邮件，未保存邮件正文或邮箱授权码。`;document.querySelector('.sidebar-foot').innerHTML=`本地数据已载入<br>共 ${data.records.length} 封邮件`}}).catch(()=>{});
@@ -97,3 +310,4 @@ document.getElementById('refresh').addEventListener('click',e=>{const b=e.curren
 </script>
 </body>
 </html>
+
