@@ -26,6 +26,7 @@ DATA_FILE = ROOT / "data" / "dashboard.json"
 GITHUB_REPO = os.environ.get("GITHUB_REPOSITORY", "mikeyin2028/order-conversion-dashboard-v2")
 GITHUB_BRANCH = "main"
 GITHUB_PATH = "docs/data/dashboard.json"
+PUBLIC_DATA_FILE = ROOT / GITHUB_PATH
 
 
 def load_dataset():
@@ -51,10 +52,7 @@ def save_dataset(new_records, display_days=5):
 
 
 def publish_dataset(dataset):
-    token = os.environ.get("GITHUB_TOKEN", "")
-    if not token:
-        return {"published": False, "reason": "missing_token"}
-    # Publish daily rollups, never per-message records or email metadata.
+    # Publish only daily rollups, never per-message records or email metadata.
     buckets = {}
     for record in dataset["records"]:
         day = (record.get("date") or "")[:10]
@@ -70,6 +68,20 @@ def publish_dataset(dataset):
         bucket["runErrors"] += record.get("runErrors") or 0
         bucket["mailCount"] += 1
     public_data = {"updatedAt": dataset["updatedAt"], "displayDays": dataset.get("displayDays", 5), "records": list(buckets.values())}
+    public_json = json.dumps(public_data, ensure_ascii=False, indent=2)
+
+    # Keep the local Pages data file in sync with the private local source.
+    try:
+        PUBLIC_DATA_FILE.parent.mkdir(parents=True, exist_ok=True)
+        temp_file = PUBLIC_DATA_FILE.with_suffix(".tmp")
+        temp_file.write_text(public_json, encoding="utf-8")
+        temp_file.replace(PUBLIC_DATA_FILE)
+    except OSError:
+        return {"published": False, "local_saved": False, "reason": "local_public_summary_write_failed"}
+
+    token = os.environ.get("GITHUB_TOKEN", "")
+    if not token:
+        return {"published": False, "local_saved": True, "reason": "missing_token"}
     api = f"https://api.github.com/repos/{GITHUB_REPO}/contents/{GITHUB_PATH}"
     headers = {"Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28"}
     sha = None
@@ -79,20 +91,22 @@ def publish_dataset(dataset):
             sha = json.loads(response.read().decode("utf-8")).get("sha")
     except urllib.error.HTTPError as exc:
         if exc.code != 404:
-            return {"published": False, "reason": f"github_http_{exc.code}"}
+            return {"published": False, "local_saved": True, "reason": f"github_http_{exc.code}"}
+    except OSError:
+        return {"published": False, "local_saved": True, "reason": "github_network_error"}
     body = {"message": "Update dashboard data", "branch": GITHUB_BRANCH,
-            "content": base64.b64encode(json.dumps(public_data, ensure_ascii=False, indent=2).encode("utf-8")).decode("ascii")}
+            "content": base64.b64encode(public_json.encode("utf-8")).decode("ascii")}
     if sha:
         body["sha"] = sha
     req = urllib.request.Request(api, data=json.dumps(body).encode("utf-8"), headers={**headers, "Content-Type": "application/json"}, method="PUT")
     try:
         with urllib.request.urlopen(req, timeout=30) as response:
             response.read()
-        return {"published": True}
+        return {"published": True, "local_saved": True}
     except urllib.error.HTTPError as exc:
-        return {"published": False, "reason": f"github_http_{exc.code}"}
+        return {"published": False, "local_saved": True, "reason": f"github_http_{exc.code}"}
     except OSError:
-        return {"published": False, "reason": "github_network_error"}
+        return {"published": False, "local_saved": True, "reason": "github_network_error"}
 
 
 def decode_mime(value: str) -> str:
@@ -241,3 +255,4 @@ if __name__ == "__main__":
     print(f"看板已启动：http://{HOST}:{PORT}")
     print(f"IMAP 服务器：{IMAP_HOST}:{IMAP_PORT}（SSL，只读扫描）")
     ThreadingHTTPServer((HOST, PORT), Handler).serve_forever()
+

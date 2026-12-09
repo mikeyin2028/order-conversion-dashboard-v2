@@ -23,7 +23,7 @@
 仓库：`mikeyin2028/order-conversion-dashboard-v2`  
 公开页面：[https://mikeyin2028.github.io/order-conversion-dashboard-v2/](https://mikeyin2028.github.io/order-conversion-dashboard-v2/)
 
-Pages 从 `main` 分支的 `/docs` 发布。扫描后，本机保存完整解析记录，并将公开汇总推送到 `docs/data/dashboard.json`；该公开 JSON 也需与仓库中的文件保持同步，确保 Pages 部署后刷新可加载最新数据。公开数据不包含邮件主题或邮件标识。任何访问页面的人都能读取公开汇总。
+Pages 从 `main` 分支的 `/docs` 发布。每次扫描后，本机先保存完整解析记录，再生成公开汇总并写入本地 `docs/data/dashboard.json`，随后将同一份 JSON 推送到 GitHub。远端发布失败时，本机完整数据和公开汇总仍已更新，管理页面会分别提示本机保存状态与 GitHub 发布状态。公开数据不包含邮件主题或邮件标识；任何访问页面的人都能读取公开汇总。
 
 ## 凭据和数据安全
 

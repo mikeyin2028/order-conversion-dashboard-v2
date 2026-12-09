@@ -30,17 +30,13 @@
    │ IMAP SSL，只读扫描
    ▼
 本机管理端（index.html + server.py）
-   ├── 保存解析记录 → data/dashboard.json（本机，不上传）
-   └── 汇总公开字段 → GitHub API
-                           │
-                           ▼
-                 docs/data/dashboard.json
-                           │
-                           ▼
-                 GitHub Pages（docs/index.html）
+   ├── 保存完整解析记录 → data/dashboard.json（本机，不上传）
+   └── 生成公开汇总（不含主题和 Message-ID）
+         ├── 保存副本 → docs/data/dashboard.json（本机）
+         └── 上传同一份 JSON → GitHub → GitHub Pages（docs/index.html）
 ```
 
-本机存档用于去重和后续累计。公开 JSON 按日期、Package、邮件状态聚合，不含邮件主题和 Message-ID。公开页面的日期选择器控制显示范围；扫描后它会更新为最近一次扫描范围。更改显示范围不删除历史数据。
+本机存档用于去重和后续累计。每次扫描都会先将按日期、Package 和邮件状态聚合的公开 JSON 写入本地 `docs/data/dashboard.json`，再把完全相同的内容上传 GitHub。公开数据不含邮件主题和 Message-ID。若远端发布失败，本机两份文件仍会更新，管理页面会明确显示未同步状态。公开页面的日期选择器控制显示范围；扫描后它会更新为最近一次扫描范围。更改显示范围不删除历史数据。
 
 ## 4. 本机操作流程
 
@@ -53,8 +49,8 @@
 
 3. 打开 `http://127.0.0.1:8766/`。
 4. 点击“邮箱连接设置”，输入邮箱地址和客户端授权码，选择扫描天数。
-5. 点击“连接并扫描”。服务会读取收件箱中符合日期范围的通知邮件，按邮件 Message-ID 合并到本机数据集，并推送公开汇总。
-6. 页面显示扫描/推送状态。公开页面刷新后读取 `docs/data/dashboard.json`，以管理端发布的 `displayDays` 作为默认日期范围；刷新会重新请求最新 JSON。
+5. 点击“连接并扫描”。服务会读取收件箱中符合日期范围的通知邮件，按邮件 Message-ID 合并到本机完整数据集，生成并保存本机公开汇总，再推送同一份公开汇总。
+6. 页面分别显示本机保存和 GitHub 发布状态。公开页面刷新后读取 `docs/data/dashboard.json`，以管理端发布的 `displayDays` 作为默认日期范围；刷新会重新请求最新 JSON。
 
 扫描范围用于本次 IMAP 搜索和看板默认显示范围。本机存档和公开汇总保留历史记录，重复扫描按邮件 ID 去重。
 
