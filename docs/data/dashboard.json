@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T04:07:00.220388+00:00",
+  "updatedAt": "2026-12-09T08:32:19.394993+00:00",
   "displayDays": 30,
   "records": [
     {
@@ -2241,6 +2241,96 @@
       "amount": 20537.86,
       "runErrors": 0,
       "mailCount": 5
+    },
+    {
+      "date": "2026-12-08",
+      "package": "EDI810",
+      "kind": "SUCCESS",
+      "successCount": 1082,
+      "errorCount": 900,
+      "amount": 0,
+      "runErrors": 0,
+      "mailCount": 4
+    },
+    {
+      "date": "2026-12-08",
+      "package": "EDI856",
+      "kind": "SUCCESS",
+      "successCount": 2029,
+      "errorCount": 175,
+      "amount": 0,
+      "runErrors": 0,
+      "mailCount": 7
+    },
+    {
+      "date": "2026-12-08",
+      "package": "AEMirrorAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 209,
+      "errorCount": 0,
+      "amount": 222333.88999999998,
+      "runErrors": 0,
+      "mailCount": 15
+    },
+    {
+      "date": "2026-12-08",
+      "package": "EDIAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 1096,
+      "errorCount": 0,
+      "amount": 31125.129999999997,
+      "runErrors": 0,
+      "mailCount": 16
+    },
+    {
+      "date": "2026-12-08",
+      "package": "DropShipAmazonAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 1058,
+      "errorCount": 0,
+      "amount": 9868.009000000002,
+      "runErrors": 0,
+      "mailCount": 15
+    },
+    {
+      "date": "2026-12-08",
+      "package": "DropShipChannelAdvisorAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 409,
+      "errorCount": 0,
+      "amount": 3755.7342999999996,
+      "runErrors": 0,
+      "mailCount": 9
+    },
+    {
+      "date": "2026-12-08",
+      "package": "WAYFAIRAutoConvert",
+      "kind": "SUCCESS",
+      "successCount": 210,
+      "errorCount": 0,
+      "amount": 13755.529999999999,
+      "runErrors": 0,
+      "mailCount": 5
+    },
+    {
+      "date": "2026-12-09",
+      "package": "EDI810",
+      "kind": "SUCCESS",
+      "successCount": 103,
+      "errorCount": 224,
+      "amount": 0,
+      "runErrors": 0,
+      "mailCount": 1
+    },
+    {
+      "date": "2026-12-09",
+      "package": "EDI856",
+      "kind": "SUCCESS",
+      "successCount": 45,
+      "errorCount": 25,
+      "amount": 0,
+      "runErrors": 0,
+      "mailCount": 1
     }
   ]
 }
